@@ -1,0 +1,2266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141416" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Attendance" />
+  <link rel="icon" type="image/png" sizes="256x256" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAMAAABrrFhUAAADAFBMVEUWFhYnJyYLDAswMC8gIB6oqKbW1tXYx6m3trXl1bfIyMeYhGeXlpWslnWypY8eIB6Kiojx5MvKt5bs3cKii2ppaGV4dnMgHh5ZVVBmWkpTRjdxZVROSkaOd1nBrIukm48eICCGe23l5eRGOy21oH748N3Hvq+enqDgzq5mUzyDbFAgHyD58+IeHiC+vsHf0K+ZgV6foKHTwJ9gTzl9cl2/wL3Av8Df4N5dUD3e4OB/gH+gn6C/wMPe3+EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADhPuQEAAABAHRSTlP//////////////////////////////////////////////////////////////////////////////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAp1XvwQAAF5tJREFUeNrlXYdi4za2BUBSpAQ2NVbJlmzHHttxZpLNvt195f9/66GRBEmoUGKzdGeSyM5Yw3NwbsEFBAConW/iz0JIX8FhTNch0EEYAmIeeXW1aU0YkLkYkAAC3KPPrrdCwMU2EAEEuueBHf2PDgclYCAGQl0nyL+oD+ifoHsC4Mjww5APva4DCED3BEB4kITBgoBH4beD/kwXoCzAkYQAoBMJEAV4O68XAqDAOpYsQJRPBLCDOvS8/hRQjgVwUAcAPASwYNgPAbn8ocwAHMyI9HVmPcWAsvrzrwYaf/I7BGTsqRKIM/SlgFII5BERDpYDQkDzgPfVZxYojz8c0gUIeA8w9w/7cgFFThguBEJWAVEPCGkMCDsnIBvtyvfgoAToYi7UuwsMGwBzCjwaCHskoFYEDYqfxsAdz4CtdAPOVQCUKuJhCSB+z2aCIPSGyAJwwAyYtwNAGJJc0FYl1KAEhgMlQFb5ZkkwZOKnROie15MC4BgmAZkHCPNamw+f2wAcQQSENANkBHh6jzGA+/7QsyARA3aCAPGinyAIYd4aGrQGIEVQNu5dzgahsvuTSwEOHAV00GYdBM5tfgytfVYD76gE2qyDT7kAhEUMGJwCAv5TJwlRlIEdEnDAAwbHTxuB4RerhcJOFSDHgCLwa8N7AI2C4W4Hd6BFCuqDD+tN4OHHH+6o+r2QqGDnga9dewqAtYhXm/+PIPzrYchaIYB2xFsNARIB8Ohy2NAOEJLaj5XApAIIaTvI64oAqFgNGxg9Xw8hEWCnh5+g7TQIz1gNhcMXAcz9WTOctgNbzwJw5ASwbvCOewEhoMUYKFwA5uXeqJbCZSegE2CvXfXXsgCspkA48H6YvAKAOyjPhLophRVr4HAE40/FT3/zhmD7FMAjERAOPvqcACp9nS8KtVoCZATA6vLvOFZBshkA6wN4vAjqIgZkg5z1fOD4EoBOO2Bh/gXooA6A2ZLfmLy/SAF8Z5DXQTeAB8FirlPrAI9gDsjCvw7ZrgBSAXgdpcHsryzNiUYx+HRjlOfx+XB7m8NqpTCsVgFwPEbdnoggDEku8DqpA2DR89DG0f4uuz+pfkOKPwSe3iEB8m7wMY0/mQh9AvobdFELS0s+WTIYF36+Jh7Sf3VRCQNthImvNhGi3t/NTCBXAMx3QI0NPg38JAJ8dYQfcMlnDIxr4HkA4D2ADsJfqQ4YReu/Mgfgs4DsQxGtbgw6UgjBkZHwBcWWoE66IYwAOIKdD2rwrPJjEuhK/0IBI5N/4QLsxSebAOqgsyA4VtP5LCCkMwHP6yoJAKiNEjoLgOGXR3tBtB3g6Tq4KwVQDsJsMwyTQEcxEGgjRU+CwBfdERDynijoMAiONgYQ2dMPCRL0rX1C6tsQQMb/M/Ro+Uc/HaV7nnd3CqCFX8iaQB7o0AFG7AJ0Xzjvg90pAaEnloM6hT/eNMgyQajrQAe3R0BW6LMQ79UfJpsKUxGEwPNujACgxUqLEg1IqwGQbYwEIbg1Beip+8CN/NclJr5yMMYJyLsAWSkAbo0Aff/iOM6K/C7MobbdbrGTMcBJ8LyO5T8EAfsHp7CCAxdv42Szx/SEFJAvCe/AjRGgweivRdWo/hcuTp+TTYRj1v0CPEoC78vrnIKeBeAup0rDaRJFcRpgvvgX0olA9/7fNwEaTOdK+83dxlGaroOAS4DuA+nB/Qdwgdfff8vtd2Hk1Xybxuma4F8HOAT9Wq8ECAEUHFAWfpv/vvggdUBKLI5IKrxhAha/qV0Ap5toEzEL9jdMQDSfL1X4ze2GGcGfrm0N3SoBujsvwv5yyf9NbO6kCYUf0ygY2OnNEpBMp+YPRQo09zHFnwZ737dt+xHeKAEenpuF/chfLd2U6j9eY9smUwPDitFtEqCZU1NpWAgA265BzLJvUwFeMFfCn7ofPADsBQGGlaCbVMDr8pgA4vXef3S5BPa3SIAXqQVgLlIuAOIBj1wBhgvR7REAHpUE/GWuMgEUBFjp7RHgPU9/qgXwwVIAFYDtCgKMPjNhXwLAB0KgUxeA0Wsm7MsFDuXAbZwLQCLAvjUFgPRQDkwlARQE9JgJe5oGLA7nQN4J8iUBGMYrvi0FgGg+PRACYzIF5AKQFGBYRm9zwr7mgbT4/1EjwIljJoCqB1iv6U0RkCynJpn11VSw2IZRzATgP5YJsB4Buh0CSA4ks146E66IwEmQlgoBVAiwohsiAJpZJ+Tn9KdEwV9bHYE4JdMg367iN/3bcQGSA+X2RyED9x0hIgGRA7M6mBPQWybsJQfOSx2gH1kswDohAMQ8B+YECJtd0x1FEI6HAJoDq0Y1MF3EiNpzIDuAlRNgXZ4J0cYeEwHuXNEHJASsnhkBIJaKoAy+ac1m60sJQNHs/BDaRy90qSJg+poCRgBK8GOVANOczSbuhXNCtJ6cLwDQUw6sMzB1uAAQgkHVAV5nzC7LhAS/tRlRENRMJQFTMxMAQpFdwv86MzkB9qX493A8BIBgrl4RJ0VQZnBvuLL+OfwZGcjmEkDBxLKb/Fz3vdC5WAWqCOAj5OjJM4PIlSoggX9CfgXNCfCfLAuPqA4A8XxOl79qgdDNBEBHTfOtfPxn2fgTBprPCSl+o5FwOs+Bvy25VbeE6BIBYF3TPyGAUNA0E9oEv+XD8SgAJNP5smCgYGHxXuAnDCS2VdI/g0+sYYOc4TeaJY/Oc+CS/2IM5AQsV1qJABiU9D/JrFkmtCdWYwF0S4BOcuByLvAvpWCY58DsMSLjleQ/s4J/MrEb428ogG4JANmmqGU5ECzzIihLXhqeFfFfsgaZ0Gf4iQAQkKkd1gUWYkvIclmmoMiBuQSsmQL/ZIIb+T8XQPW9ByOA5sBMAbII5nIOzCTgcwImFQLOnRP6T7OSAEahAN3NNkUtCw6oALZ6dZCQvjYV4392JszwEwEgNBYFgETeErXMHGE6L+dAYRt3UodPw+A5mTCYcPxUACMiAFd2xS2ZCqZLrNUfkWRCJf7J6xlRPccvCWB4AjyeA2scLM1YGaYiY6Jg4Jw54TrDf4EAQLc5cFnHP51nObAyjdP8iQr/7GQmXM8mWSOpuQA6JID2QpfLuhOYaah+xLWlwj+bnWiQRwV+G46IABCx2o/HfxEFyT+qHJh3MpX4T3RHNwX+SwTQIQGPc7ETdFnogLpAPQdmjxLMFPCJHWsLbKyJObtCAKC7HEinPhn+ZV4IqHOgaOYaKvzWzDicCTWDhQluazQmAkQvdCkZywH4+dAT0mqwht88uk4IbYZ/VhPA8AQUvdClTMK8Ng9Uh0EZPsluB5aKoZ/HCWIxGhEB4O/SzvCCACc5/IRFGJwVsJgdyISB9CdfLxMA6DAHypZVwebBEMgRWXLwexXwDUsdBkkBUASKUgQYnAAyD6z0APk8aO6+H3tCFLkFfjODT02VCSOr4IoUjNpF+EFnOdCsM0DCwRYee0IEfWlQJQIsxZxwY/xLwn+pALohADzTta/6hyPmD/HxJ0RrgxNgmv8shp9aLRNq9uSgAIYnALNdcT+rBCxXz8cfEGk2hy8PP5NANROyBCAVC5cKoBMCgNgX+pNtipEEsNiebFcF1mz2T6uK3zbsSiYMZk9yvnC1URGQLvMPxvyUPcH596knRBu3Dt8w3oxKJlxbT3LGJGniQvxtE8A/+L8oNsT9mBbR0MT66Sf06/j/fHuzjUDuIEbGU6lkcrVL8V9PgK7D/EJE/gLElX2xP4QfuOnpRyTYasNvU5MyIUqMpTxpmFwhANDGoOvy6NP1wNrGYL41ytHOIEC3y/D/NGxOwDr/Oc2uzBqNDRrKBcTBb/y/u2weaC4qEmD7RB/25zwgyYQSfEPAp5ZlQpIAnsoM/PflAgDXYy++sWNMADxdqHbGm250zhMiaNTkT83P17yq+CdlAfRHQHbqpS7digp1ABcmPRiiRsDCCc96QrS3FMNv+zafE6L1rIJ/5oPL8V9FwCe7Bjo784Z/TwfplJ2MYS4qjpCHwPLTKlpjGQFvb3aJAZoJUVLFf50AwDWxLwt+uQrYreiuKQ4HMRevUhhYOAlvFGibKFozC4it11G00cobO23CwNv/lNAzAgK6l8J6mrcpgOtcgFPgsUOhQvhJOQDRtDgf5fW1EIGL6bZo2zXoJhD64P/3xI1AMPxgrUmZ0DJspZEsYj+1K4ArCYDFoT+fIbsDAjyaD/IZMa9CBQsnTuJ0T3fFu/mWqGwnjGUHgb8uVGAblbGnnyq3H0kYXM+r+MsCOIMA1A4BOXweCkM95McAJ2b1mBwG33S3ySZOcQn/H9liKJHAOvCDTAQoLkU/n32qnlQC1jqqJgAigKipANC1BIhxB7o4EY0deBWyE+BpDnyoEsAocNIkjvOPB4s9cX9kBFAJ4FwDCMoS8AUDJDv6tQDYXADXuYAuKUAEf374s84OwIdAMxcPi4faYUnmwzZJhADkz0Vk66E0ChAJRPluR6OM32f47dnTdQJQ/YFLQr9eTAH44ef8zFN6HdrfU3o4Wp0AekpGHJQIkIKAiAJ+kElAMwr3F/gNyzaeTgigOfxLXED3hO7za6Do6V/8+GvdXbgPjIKHshfgOInivV0igDDwX2UJ4FwCvlGMPncA8o1/1fBfJIDLY4C4+ZVFOy/3AMiOwKbnH5EcaBYH5JUE8EHwyyGwKoFJJgHxjBsjR88ioGG4/uz3yTUCOLS20CDsZfceEfA7VvpnJVB+/YezeMkZkCUgCaBMgAiDc5EIcN758g2/NP6Gbz09za4RAFJT0HziIxyAnvjMznwNwSc7/pt4QMIEwChwZQbcjzwEVggQEpgzCaxxIYHIkByA/IxvU/yVTSQzu1EKQKrXjapefsifLqKAOPNW3ABLCcB/OW5OgRQJmACCGgGFBP4zqUgAQd8uBQCSAWez6kZSK7ogBaIyF01yn55DJyywIBgWR94RIrSF67gvZQqYANIkiUgV6FYJKKLAE5fAnlRDmQQKAih+60lqgucCgBcUgWJ/9hEC9CO1v+5xH/D4VyVnAnuT4C8IEAw8UAEk8RqrCfhfjudJJAJ/DcoS4PipA8jGthNZ6XmNIFQWP0JyRjzm8/l0h4S8Hbv7Wkx82Hn/Xvn2R9oIWDgvjkSACIYPRABJFgJL+CUJZFHArkqAEEBeTMr4OQdVAZyjAYYeHQ+CUrWTN7y83WcIQm/nsfBHrz6rHngIQWrSc0JfqAheCgrchfNOPUAlADkRTAoJIEkCJALadkAcwKIroCUCjHMFUGiejX35D+vqOhfmM3ye5+llxyTb7dhB77r6ygsClTHgvLyUCNgyAWCVAKQp0VJEAXuviTC1tsUsKLDJ/6O7IMoS8GGZAHSyAlSRpXaBXdHqYHU+2AE62aG33h24+JTmQOm82EwFBL8b8xCoJEBiYF6VQGLzaTAOzKc/ik+UZlYVwMEV14wZNV2VLM8rPX6st/AGdusrDLNrD+lp10rDC8cpU8CMCuDfeQ5UESCiwL/IMBuYRIH9Rkgg4NMBIoBiq0T+ocK6ANDJEKhyGFj0tfWi1/kpOp7i4nN61j8ZdzJV2eVdi6/qam0ZP2WAc0BTQJqFwCME0ETAC+JMAhuOH5sTw5JtRkko74g55gEK+AjUCRDw6aUGIbviU3xbL7I91cLBs273i5VTpcBxnQecJPSovMecAEUYKCWCvY2FBCCRgI8Dd2KVCSCTKLOSAlQCQNXiD6mCpgxexD7a3KMzXBiSoE+vuQjpNR/smPPDZ93CB6dGABGBI4ogWzX6pTzwH9YfpAz49loXEvAJfp+4u/yxcs5AeT38rDJQTYCeyZ7d7g2Zg+vsYHvm/QT/F0l/Hrvz2jt4zrMO0roAqLmrfyTsqDycNbYy43Q8iq/yThGRfGD7USYB8pUxqXhMfU/cwQiADsPPfqBQOtx9geI+I8oAif3siOMwPHnVhe66agI+xEWGzyQXJvzg1JJt6DkyUZSdsU+pwr7N50QIRT4RgKUgwGgqANWShHABWuUweEQDGUaif1ntun78zm8IosVKRYArfUL4gMGEcUPsmViSvH+snMdMAlqArZldi5o1AaDTDaBDCzI6LW/Zr+xqp5BP7YQYvsRE54Q5DyuHUlBhwcXwFAEoKRsh4cNdYPrRH1YMTYwKAeyf9cERlQEfJqD4v3yKG7L7TD6BKHI8j0vfy2a6xy0Ezwt2VL5ToyAFJwl4jt/f3/+RE0BfvjuLlD/nejaz3+qBsy4A1CgCSJSJewzC4mpHjninn3+8eQj2D1gQUPIEN9sUdcxAmso3bdCv3t+x+4xYf3xmkNnQ25/GnyUG1ui8IugYfvEzJPaR4sbj93oX1uxuB5IDcXFfxConwd2eFgDxgW2a28eW2kf6vtpSF1ibtDn6Rn8ZEgfVFNA4Akqlk5jXlW61Zenu/Ou9PJIDf63KJhhIzsCPwq1smNr2Y7siP6sRsWf2Zv95UABXEQA4clHtgktudNBdIgBMNIBLDKycbGNwKfYoJIAL6JiTh7eYhI/AlJeI37JoWN4UeYKBo94nClzPE7fZhNndfo3gkxzIHx2XNECAvKsfElVj8hZvOfZcOivCCXw2LL+yPswCYoCaKOAEfpoBIfgKs+B3yb0WzssvXBEAw7LXTz6jkMCqhJ7evkIIiLFVLR/ZEkFVAODk+x+lgF3msQPg0ttMdJBkAsBlBpz4XI3quFJGrahL7A1DWhopCAjQ+TngNAE6LXTBVYZd4b7CDzgN2JFy4CmRxuX6afWLZIKtb/l+aXmo2CbRDn72k2xN9yqD7gqXTQigyIEnozQsCWCFuQBsX2aAs0DmCehYFYgajD/7yfDq62zSh20FP4sHcg48401cPn92XSGA7Z5oncyLMJtHykRoSvxF26sB/ivinhQDHKdCACfBwWGDRP3suGJJ4UUoANMGoTAcFCwE6GwFIHAOA9da/KDATxg4MwRmtn0QfWTmAiQtunZQNbwPsL05CKMSDc7QP2rj4FKlADARQKMPcqNnVzDwwrPgoxEUe+kkDgJwEAUCzfy/HQ0kD1hpTtpw49I2u3qMycC1/HXZOAH+RrnZstYBQKgvArBaACv83OyvQM/FlkK6u85YqyyoCQBdlP/bw6+5+JeSgBQ0JADg0nmLQcSnh2UC8ObMANibAv52Dwggafo3oMTMP2M+NY1orcC/PiAAVNsJ0hcBpAhSE5CGjQkAWKBnAlB7wOY8AOfDv5aA2FVGwNU2ac4wkcCU+f+Daz6ug2r4Y99QNXdRfQMcQn0pwHHUDtA0ArCnDjHrLP76tXgNlIY1ZTmPLhbA1QQkygiwwh/wkvdHCb169WPrmn5QqX+5rU9iQI3AX08AVlfBqXbR+yOQ4tUeOwubqb46CfADcNqJUa8EPC9EH0ieBeJtrF/4/gimW1pD0mv30noJAE9Xs6hfArYr3sfcF8O/Td8v/wwjQBpVVLSpGV09g4dm9Nfgv1IB2vOzphW7J9kC4jVvT37gWTvwcdwzAKC+CTij59Lu27UOv40J8aD40bX4uyWgdUEpq6DxEtCBS7XtAK30hMZAAEIDEgDafevmDoCuYQB0xUBXeaVlAbR1kUurb9on/n7vOG6VgTbQj5WA85Z0WhHAaAk4a133whnwdyDg/BIL3aYLnF1ioZsmQPlZh3YKwG9BQF0OoG3434QAJIq9o7tfb5IAVHpRhX8HBEhDfW3r4JvHgNqjInRfBHQ1/t/GBRpvfrpBBaBO8KNvArkj/X/TGIDuggB07wT0gv7bEYBax4/uXQDoe41/+/jRXY/+NyMAgTsn4B4VgLoe/29AAOpu8MdGwNFzcG6fgIPnH2TN0JtXAFL2QhHoEv3YYgDqIeqPkgCk+Ar1xMD4CECox/EfBQGo8jI74ONuCABddby/aSGE7oyAIUd/fApA904AyPcA3xMBSC787loBCN23C/ST+yEcJwG9FT6bzUgJ6MfgJoo2cHwE9Db+4yWgt6A3DhdAlclPj1F/FEEQoWFT3/AESBzcJQGV/S7g/ghAct//LhUgsdD//Gc8hRCSPOAuCZCSIED3SoAUCsH9EoCGSokjWwXu3RPGtipWPNh9tsT7TojsL/1/0nyi6VimFigAAAAASUVORK5CYII=" />
+  <link rel="apple-touch-icon" sizes="256x256" href="data:image/png;base64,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" />
+  <title>Attendance Tracker Pro</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    if (window.tailwind) {
+      window.tailwind.config = { darkMode: 'class' };
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    .ambient-bg {
+      background-image:
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.10) 0px, transparent 45%),
+        radial-gradient(at 50% 100%, rgba(139, 92, 246, 0.08) 0px, transparent 50%);
+    }
+    .dark .ambient-bg {
+      background-image:
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.18) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.12) 0px, transparent 45%),
+        radial-gradient(at 50% 100%, rgba(139, 92, 246, 0.12) 0px, transparent 50%);
+    }
+
+    .pattern-grid {
+      background-image: radial-gradient(currentColor 1px, transparent 1px);
+      background-size: 14px 14px;
+    }
+    .pattern-stripes {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        currentColor 0,
+        currentColor 1px,
+        transparent 1px,
+        transparent 10px
+      );
+    }
+    .pattern-dots {
+      background-image: radial-gradient(circle, currentColor 1.25px, transparent 1.25px);
+      background-size: 16px 16px;
+    }
+
+    @keyframes shimmerSlide {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    .bar-safe {
+      background: linear-gradient(90deg, #10b981 0%, #34d399 45%, #6ee7b7 50%, #34d399 55%, #10b981 100%);
+      background-size: 200% 100%;
+      animation: shimmerSlide 2.6s linear infinite;
+      box-shadow: 0 0 12px rgba(16, 185, 129, 0.45);
+    }
+
+    @keyframes pulseBar {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.72; }
+    }
+    .bar-warn {
+      background: linear-gradient(90deg, #f59e0b, #fbbf24);
+      animation: pulseBar 1.8s ease-in-out infinite;
+    }
+
+    @keyframes dangerStripes {
+      0% { background-position: 0 0; }
+      100% { background-position: 28px 0; }
+    }
+    .bar-danger {
+      background-color: #e11d48;
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.28) 0px,
+        rgba(255, 255, 255, 0.28) 7px,
+        transparent 7px,
+        transparent 14px
+      );
+      background-size: 28px 28px;
+      animation: dangerStripes 1s linear infinite;
+      box-shadow: 0 0 12px rgba(225, 29, 72, 0.45);
+    }
+
+    @keyframes cardPop {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.018); }
+      100% { transform: scale(1); }
+    }
+    .anim-pop {
+      animation: cardPop 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes cardShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-5px); }
+      40% { transform: translateX(5px); }
+      60% { transform: translateX(-3px); }
+      80% { transform: translateX(3px); }
+    }
+    .anim-shake {
+      animation: cardShake 0.38s ease-in-out;
+    }
+
+    @keyframes glowSafe {
+      0%, 100% { filter: drop-shadow(0 0 6px rgba(16, 185, 129, 0.45)); }
+      50% { filter: drop-shadow(0 0 14px rgba(16, 185, 129, 0.8)); }
+    }
+    .ring-glow-safe {
+      animation: glowSafe 2.4s ease-in-out infinite;
+    }
+
+    @keyframes glowDanger {
+      0%, 100% { filter: drop-shadow(0 0 5px rgba(244, 63, 94, 0.45)); }
+      50% { filter: drop-shadow(0 0 14px rgba(244, 63, 94, 0.85)); }
+    }
+    .ring-glow-danger {
+      animation: glowDanger 1.5s ease-in-out infinite;
+    }
+
+    @keyframes floatUpFade {
+      0% { opacity: 1; transform: translate(-50%, 0) scale(0.9); }
+      100% { opacity: 0; transform: translate(-50%, -36px) scale(1.15); }
+    }
+    .float-badge {
+      position: fixed;
+      pointer-events: none;
+      z-index: 60;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 3px 10px;
+      border-radius: 9999px;
+      animation: floatUpFade 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes pingSoft {
+      75%, 100% { transform: scale(2); opacity: 0; }
+    }
+    .beacon-ping {
+      animation: pingSoft 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+  </style>
+</head>
+<body class="ambient-bg min-h-screen overflow-x-hidden bg-slate-50 text-slate-900 antialiased transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
+  <main class="mx-auto max-w-2xl px-4 py-5 sm:px-6 sm:py-8">
+    <!-- 1. TOP BAR -->
+    <header class="mb-5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <img
+          src="data:image/png;base64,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"
+          alt="Attendance Pro App Icon"
+          class="h-11 w-11 shrink-0 rounded-2xl object-cover shadow-md shadow-slate-900/30 ring-1 ring-amber-200/30"
+        />
+        <div>
+          <h1 class="text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl dark:text-white">Attendance Pro</h1>
+          <p id="today-date" class="text-xs font-medium text-slate-500 dark:text-slate-400"></p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5">
+        <button
+          id="sound-btn"
+          type="button"
+          aria-label="Toggle sound effects"
+          title="Toggle sound effects"
+          class="inline-flex items-center gap-1 rounded-xl border border-slate-200/90 bg-white/90 px-2.5 py-2 text-xs font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:bg-slate-100 active:scale-95 dark:border-slate-700 dark:bg-slate-800/90 dark:text-slate-200 dark:hover:bg-slate-700"
+        >
+          <span id="sound-label">SFX On</span>
+        </button>
+        <button
+          id="dark-mode-btn"
+          type="button"
+          aria-label="Toggle dark mode"
+          class="inline-flex items-center gap-1 rounded-xl border border-slate-200/90 bg-white/90 px-2.5 py-2 text-xs font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:bg-slate-100 active:scale-95 dark:border-slate-700 dark:bg-slate-800/90 dark:text-slate-200 dark:hover:bg-slate-700"
+        >
+          <span id="dark-mode-label">Dark</span>
+        </button>
+        <button
+          id="export-csv-btn"
+          type="button"
+          class="rounded-xl border border-indigo-200 bg-indigo-50/90 px-2.5 py-2 text-xs font-semibold text-indigo-700 shadow-sm transition hover:bg-indigo-100 active:scale-95 dark:border-indigo-800/80 dark:bg-indigo-950/70 dark:text-indigo-300 dark:hover:bg-indigo-900/70"
+        >
+          Export CSV
+        </button>
+        <button
+          id="reset-all-btn"
+          type="button"
+          class="rounded-xl border border-slate-200/90 bg-white/90 px-2.5 py-2 text-xs font-semibold text-slate-700 shadow-sm transition hover:bg-slate-100 active:scale-95 dark:border-slate-700 dark:bg-slate-800/90 dark:text-slate-200 dark:hover:bg-slate-700"
+        >
+          Reset All
+        </button>
+      </div>
+    </header>
+
+    <!-- Toast notification -->
+    <div
+      id="toast"
+      role="status"
+      aria-live="polite"
+      class="mb-4 hidden rounded-2xl border border-emerald-200 bg-emerald-50/95 px-4 py-2.5 text-xs font-semibold text-emerald-800 shadow-sm backdrop-blur dark:border-emerald-800 dark:bg-emerald-950/85 dark:text-emerald-300"
+    ></div>
+
+    <!-- 2. HERO OVERALL DASHBOARD WITH ANIMATED MOOD RING -->
+    <section
+      id="hero-card"
+      aria-label="Overall attendance summary"
+      class="relative mb-5 overflow-hidden rounded-3xl border border-slate-200/90 bg-white/95 p-5 shadow-md shadow-slate-200/50 backdrop-blur transition-all duration-300 dark:border-slate-800 dark:bg-slate-900/95 dark:shadow-none"
+    >
+      <div id="hero-aura" class="pointer-events-none absolute -top-16 -right-16 h-44 w-44 rounded-full bg-indigo-400/15 blur-3xl transition-colors duration-500"></div>
+
+      <div class="relative flex flex-col items-center gap-5 sm:flex-row sm:justify-between">
+        <div class="flex items-center gap-4">
+          <div class="relative h-24 w-24 shrink-0">
+            <svg id="overall-ring-svg" viewBox="0 0 100 100" class="h-full w-full -rotate-90">
+              <circle cx="50" cy="50" r="42" fill="none" stroke-width="9" class="stroke-slate-100 dark:stroke-slate-800" />
+              <circle
+                id="overall-ring-bar"
+                cx="50"
+                cy="50"
+                r="42"
+                fill="none"
+                stroke-width="9"
+                stroke-linecap="round"
+                stroke-dasharray="263.89"
+                stroke-dashoffset="263.89"
+                class="stroke-indigo-500 transition-all duration-700 ease-out"
+              />
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+              <span id="overall-percent" class="text-xl font-black tracking-tight text-slate-900 dark:text-white">—</span>
+              <span class="text-[9px] font-bold uppercase tracking-widest text-slate-400">Overall</span>
+            </div>
+          </div>
+
+          <div class="min-w-0">
+            <div class="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200" id="hero-mood-pill">
+              <span class="relative flex h-2 w-2">
+                <span id="hero-beacon-ping" class="beacon-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                <span id="hero-beacon-dot" class="relative inline-flex h-2 w-2 rounded-full bg-indigo-500"></span>
+              </span>
+              <span id="overall-status-title">Ready to Track</span>
+            </div>
+            <p id="overall-status-sub" class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+              Tap + Attended, +2, or + Missed below to start tracking.
+            </p>
+          </div>
+        </div>
+
+        <!-- Stat Tiles -->
+        <div class="grid w-full grid-cols-3 gap-2 sm:w-auto sm:min-w-[244px]">
+          <div class="rounded-2xl border border-emerald-200/80 bg-emerald-50/75 px-2 py-2.5 text-center dark:border-emerald-900/70 dark:bg-emerald-950/40">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:text-emerald-400">Attended</p>
+            <p id="overall-attended" class="mt-0.5 text-lg font-black text-emerald-700 dark:text-emerald-300">0</p>
+          </div>
+          <div class="rounded-2xl border border-rose-200/80 bg-rose-50/75 px-2 py-2.5 text-center dark:border-rose-900/70 dark:bg-rose-950/40">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-rose-700 dark:text-rose-400">Missed</p>
+            <p id="overall-missed" class="mt-0.5 text-lg font-black text-rose-700 dark:text-rose-300">0</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/90 px-2 py-2.5 text-center dark:border-slate-800 dark:bg-slate-800/70">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">Total</p>
+            <p id="overall-total" class="mt-0.5 text-lg font-black text-slate-900 dark:text-white">0</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Target Slider inside Hero -->
+      <div class="mt-4 border-t border-slate-100 pt-3.5 dark:border-slate-800">
+        <div class="flex items-center justify-between gap-2">
+          <label for="target-slider" class="text-xs font-bold text-slate-700 dark:text-slate-300">Target Goal</label>
+          <span id="target-value" class="rounded-lg bg-indigo-50 px-2.5 py-0.5 text-xs font-extrabold text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300">75%</span>
+        </div>
+        <div class="mt-2 flex items-center gap-2.5">
+          <span class="text-[11px] font-semibold text-slate-400">50%</span>
+          <input
+            id="target-slider"
+            type="range"
+            min="50"
+            max="100"
+            step="1"
+            value="75"
+            class="h-2 flex-1 cursor-pointer appearance-none rounded-lg bg-slate-200 accent-indigo-600 dark:bg-slate-700"
+          />
+          <span class="text-[11px] font-semibold text-slate-400">100%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. APP NAVIGATION TABS -->
+    <nav aria-label="App views" class="mb-5 grid grid-cols-2 gap-1.5 rounded-2xl border border-slate-200/90 bg-white/90 p-1.5 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
+      <button
+        id="tab-subjects-btn"
+        type="button"
+        data-tab="subjects"
+        class="app-tab-btn rounded-xl bg-indigo-600 py-2 text-xs font-bold text-white shadow-sm transition"
+      >
+        Subjects &amp; Labs
+      </button>
+      <button
+        id="tab-insights-btn"
+        type="button"
+        data-tab="insights"
+        class="app-tab-btn rounded-xl py-2 text-xs font-bold text-slate-600 transition hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+      >
+        Calendar, Charts &amp; Log
+      </button>
+    </nav>
+
+    <!-- VIEW 1: SUBJECTS & LABS -->
+    <div id="view-subjects">
+      <section aria-label="Subjects" class="mb-6">
+        <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Your Subjects</h2>
+            <span id="target-summary-label" class="text-[11px] text-slate-400 dark:text-slate-500">Target: 75% · Auto-saved</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <label for="type-filter-select" class="sr-only">Filter by lecture or lab</label>
+            <select
+              id="type-filter-select"
+              class="rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 shadow-sm focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            >
+              <option value="all">All Types</option>
+              <option value="lecture">Lectures Only</option>
+              <option value="lab">Labs Only</option>
+            </select>
+            <label for="sort-select" class="sr-only">Sort subjects</label>
+            <select
+              id="sort-select"
+              class="rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 shadow-sm focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            >
+              <option value="default">Sort: Default</option>
+              <option value="lowest">Lowest % first</option>
+              <option value="highest">Highest % first</option>
+              <option value="name">Name (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Day filter bar -->
+        <div id="day-filter-bar" class="mb-4 flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Filter subjects by day"></div>
+
+        <!-- Subject cards -->
+        <ul id="subject-list" class="space-y-4"></ul>
+      </section>
+
+      <!-- Add Subject / Lab Form -->
+      <section aria-label="Add a subject" class="mb-6 rounded-3xl border border-slate-200/90 bg-white/95 p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900/95">
+        <h2 class="mb-2.5 text-sm font-bold text-slate-800 dark:text-slate-100">Add a Subject or Lab</h2>
+        <form id="add-subject-form" class="space-y-3">
+          <div class="flex flex-col gap-2 sm:flex-row">
+            <label for="subject-input" class="sr-only">Subject name</label>
+            <input
+              id="subject-input"
+              type="text"
+              maxlength="50"
+              placeholder="e.g., Basic Electronics Lab, Calculus..."
+              class="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:bg-slate-800"
+            />
+            <label for="subject-type-select" class="sr-only">Class type</label>
+            <select
+              id="subject-type-select"
+              class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-xs font-semibold text-slate-700 focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+            >
+              <option value="lecture">Lecture (1h)</option>
+              <option value="lab">Lab / Practical (2h)</option>
+            </select>
+            <label for="theme-select" class="sr-only">Card theme</label>
+            <select
+              id="theme-select"
+              class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-xs font-semibold text-slate-700 focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+            >
+              <option value="auto">Auto Theme</option>
+              <option value="math">Math (Blue)</option>
+              <option value="physics">Physics (Violet)</option>
+              <option value="cs">Coding (Cyan)</option>
+              <option value="english">Literature (Amber)</option>
+              <option value="chemistry">Chemistry (Teal)</option>
+              <option value="biology">Biology (Green)</option>
+              <option value="arts">Arts (Pink)</option>
+            </select>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="mr-1 text-[11px] font-semibold text-slate-500 dark:text-slate-400">Class days:</span>
+              <div id="new-subject-days" class="flex flex-wrap gap-1.5"></div>
+            </div>
+            <button
+              id="add-subject-btn"
+              type="submit"
+              class="rounded-xl bg-indigo-600 px-4 py-2 text-xs font-bold text-white shadow-sm shadow-indigo-500/20 transition hover:bg-indigo-700 active:scale-95"
+            >
+              Add Subject
+            </button>
+          </div>
+        </form>
+        <p id="form-error" class="mt-2 hidden text-xs font-semibold text-rose-600 dark:text-rose-400" role="alert"></p>
+      </section>
+    </div>
+
+    <!-- VIEW 2: MONTHLY CALENDAR, CHARTS, SIMULATOR, LOG & BACKUP -->
+    <div id="view-insights" class="hidden space-y-5">
+      <!-- MONTHLY CALENDAR VIEW -->
+      <section aria-label="Monthly attendance calendar" class="rounded-3xl border border-slate-200/90 bg-white/95 p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900/95">
+        <div class="mb-3.5 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm font-bold text-slate-800 dark:text-slate-100">Monthly Attendance Calendar</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Tap any date to inspect or log a class you forgot.</p>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button
+              id="cal-prev-btn"
+              type="button"
+              aria-label="Previous month"
+              class="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-bold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+            >
+              &lsaquo;
+            </button>
+            <span id="cal-month-label" class="min-w-[116px] text-center text-xs font-extrabold text-slate-800 dark:text-slate-100"></span>
+            <button
+              id="cal-next-btn"
+              type="button"
+              aria-label="Next month"
+              class="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-bold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+            >
+              &rsaquo;
+            </button>
+          </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="mb-3 flex flex-wrap items-center gap-3 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+          <span class="inline-flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>All Attended</span>
+          <span class="inline-flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-amber-500"></span>Mixed</span>
+          <span class="inline-flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-rose-500"></span>Missed</span>
+        </div>
+
+        <!-- Weekday headers -->
+        <div class="mb-1.5 grid grid-cols-7 text-center text-[10px] font-bold uppercase tracking-wider text-slate-400">
+          <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+        </div>
+
+        <!-- Calendar grid -->
+        <div id="calendar-grid" class="grid grid-cols-7 gap-1.5"></div>
+
+        <!-- Selected Day Inspector + Quick Back-Log -->
+        <div id="calendar-day-panel" class="mt-4 rounded-2xl border border-slate-200/80 bg-slate-50/90 p-3.5 dark:border-slate-800 dark:bg-slate-800/60">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 id="selected-date-title" class="text-xs font-extrabold text-slate-800 dark:text-slate-100"></h3>
+            <span id="selected-date-summary" class="text-[11px] font-semibold text-slate-500 dark:text-slate-400"></span>
+          </div>
+
+          <ul id="selected-date-entries" class="mt-2 space-y-1.5"></ul>
+
+          <!-- Quick Log for Selected Date -->
+          <div class="mt-3 border-t border-slate-200/80 pt-3 dark:border-slate-700/80">
+            <p class="mb-2 text-[11px] font-bold text-slate-600 dark:text-slate-300">Log a class for this date:</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <label for="cal-log-subject" class="sr-only">Subject for selected date</label>
+              <select
+                id="cal-log-subject"
+                class="min-w-[140px] flex-1 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-800 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+              ></select>
+              <button
+                id="cal-log-attend1-btn"
+                type="button"
+                class="rounded-xl bg-emerald-600 px-2.5 py-1.5 text-xs font-bold text-white shadow-sm transition hover:bg-emerald-700 active:scale-95"
+              >
+                +1 Att
+              </button>
+              <button
+                id="cal-log-attend2-btn"
+                type="button"
+                class="rounded-xl bg-teal-600 px-2.5 py-1.5 text-xs font-bold text-white shadow-sm transition hover:bg-teal-700 active:scale-95"
+              >
+                +2 Lab
+              </button>
+              <button
+                id="cal-log-miss-btn"
+                type="button"
+                class="rounded-xl border border-rose-200 bg-rose-50 px-2.5 py-1.5 text-xs font-bold text-rose-700 transition hover:bg-rose-100 active:scale-95 dark:border-rose-900 dark:bg-rose-950/60 dark:text-rose-300"
+              >
+                Missed
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Comparison Chart -->
+      <section aria-label="Subject comparison chart" class="rounded-3xl border border-slate-200/90 bg-white/95 p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900/95">
+        <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm font-bold text-slate-800 dark:text-slate-100">Subject Comparison</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Attendance % across subjects vs. your dashed target line.</p>
+          </div>
+          <span id="chart-target-pill" class="rounded-full bg-indigo-50 px-2.5 py-1 text-[11px] font-bold text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300">
+            Target: 75%
+          </span>
+        </div>
+        <div class="relative h-60 w-full">
+          <canvas id="attendance-chart" aria-label="Bar chart of attendance percentage by subject"></canvas>
+        </div>
+      </section>
+
+      <!-- Interactive What-If Bunk / Recovery Simulator -->
+      <section aria-label="What-if simulator" class="rounded-3xl border border-slate-200/90 bg-white/95 p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900/95">
+        <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm font-bold text-slate-800 dark:text-slate-100">What-If Simulator</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Preview your future % before skipping or attending upcoming classes.</p>
+          </div>
+          <select
+            id="sim-subject-select"
+            aria-label="Choose subject to simulate"
+            class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+          ></select>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div class="rounded-2xl border border-emerald-200/70 bg-emerald-50/50 p-3 dark:border-emerald-900/60 dark:bg-emerald-950/30">
+            <div class="flex items-center justify-between text-xs font-bold text-emerald-800 dark:text-emerald-300">
+              <label for="sim-attend-slider">If I attend next</label>
+              <span id="sim-attend-val">0 classes</span>
+            </div>
+            <input id="sim-attend-slider" type="range" min="0" max="15" value="0" class="mt-2 h-2 w-full cursor-pointer accent-emerald-600" />
+          </div>
+
+          <div class="rounded-2xl border border-rose-200/70 bg-rose-50/50 p-3 dark:border-rose-900/60 dark:bg-rose-950/30">
+            <div class="flex items-center justify-between text-xs font-bold text-rose-800 dark:text-rose-300">
+              <label for="sim-miss-slider">If I miss next</label>
+              <span id="sim-miss-val">0 classes</span>
+            </div>
+            <input id="sim-miss-slider" type="range" min="0" max="15" value="0" class="mt-2 h-2 w-full cursor-pointer accent-rose-600" />
+          </div>
+        </div>
+
+        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-slate-200/80 bg-slate-50/90 px-4 py-3 dark:border-slate-800 dark:bg-slate-800/60">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-wide text-slate-400">Projected Attendance</p>
+            <p id="sim-result-note" class="text-xs font-medium text-slate-600 dark:text-slate-300">Move a slider to test a scenario.</p>
+          </div>
+          <span id="sim-result-pct" class="text-2xl font-black text-indigo-600 dark:text-indigo-400">—</span>
+        </div>
+      </section>
+
+      <!-- Recent Activity Log -->
+      <section aria-label="Recent activity log" class="rounded-3xl border border-slate-200/90 bg-white/95 p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900/95">
+        <div class="mb-3 flex items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm font-bold text-slate-800 dark:text-slate-100">Recent Activity Log</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Date-stamped record of classes and labs you marked.</p>
+          </div>
+          <button
+            id="clear-log-btn"
+            type="button"
+            class="rounded-xl border border-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+          >
+            Clear Log
+          </button>
+        </div>
+        <ul id="activity-log-list" class="divide-y divide-slate-100 dark:divide-slate-800"></ul>
+      </section>
+
+      <!-- Backup & Restore -->
+      <section aria-label="Backup and restore" class="rounded-3xl border border-slate-200/90 bg-white/95 p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900/95">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-sm font-bold text-slate-800 dark:text-slate-100">Backup &amp; Restore</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Save a backup file or move your data to another phone.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              id="backup-json-btn"
+              type="button"
+              class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+            >
+              Save Backup
+            </button>
+            <label
+              for="restore-json-input"
+              class="cursor-pointer rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-2 text-xs font-bold text-indigo-700 transition hover:bg-indigo-100 dark:border-indigo-800/80 dark:bg-indigo-950/70 dark:text-indigo-300 dark:hover:bg-indigo-900/70"
+            >
+              Restore
+            </label>
+            <input id="restore-json-input" type="file" accept="application/json,.json" class="sr-only" />
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const STORAGE_KEY = 'subject_attendance_tracker_v1';
+    const TARGET_STORAGE_KEY = 'subject_attendance_target_v1';
+    const LOG_STORAGE_KEY = 'subject_attendance_log_v1';
+    const DARK_STORAGE_KEY = 'subject_attendance_dark_v1';
+    const SOUND_STORAGE_KEY = 'subject_attendance_sound_v1';
+
+    const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    const JS_DAY_TO_LABEL = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    const NOW = new Date();
+    const TODAY_DAY = JS_DAY_TO_LABEL[NOW.getDay()];
+    const RING_CIRCUMFERENCE = 2 * Math.PI * 42;
+
+    function toDateKey(dateObj) {
+      const y = dateObj.getFullYear();
+      const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+      const d = String(dateObj.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    const TODAY_KEY = toDateKey(NOW);
+
+    function formatDateKeyLabel(dateKey) {
+      const [y, m, d] = dateKey.split('-').map(Number);
+      const dt = new Date(y, m - 1, d);
+      return dt.toLocaleDateString(undefined, {
+        weekday: 'short',
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric'
+      });
+    }
+
+    // SUBJECT CARD THEMES
+    const SUBJECT_THEMES = {
+      math: {
+        label: 'Mathematics',
+        chartColor: '#2563eb',
+        cardBorder: 'border-blue-200/90 dark:border-blue-900/70',
+        headerBg: 'bg-gradient-to-r from-blue-50 via-indigo-50/70 to-white dark:from-blue-950/60 dark:via-slate-900 dark:to-slate-900',
+        patternClass: 'pattern-grid text-blue-300/45 dark:text-blue-400/15',
+        iconBg: 'bg-gradient-to-br from-blue-500 to-indigo-600 text-white shadow-blue-500/25',
+        tagBg: 'bg-blue-100/90 text-blue-700 dark:bg-blue-950 dark:text-blue-300',
+        accentLine: 'bg-gradient-to-r from-blue-500 to-indigo-500',
+        iconSvg: `<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M9 7v11a2 2 0 0 1-2 2"/><path d="M15 7v9a2 2 0 0 0 2 2h1"/></svg>`
+      },
+      physics: {
+        label: 'Physics',
+        chartColor: '#7c3aed',
+        cardBorder: 'border-violet-200/90 dark:border-violet-900/70',
+        headerBg: 'bg-gradient-to-r from-violet-50 via-purple-50/70 to-white dark:from-violet-950/60 dark:via-slate-900 dark:to-slate-900',
+        patternClass: 'pattern-dots text-violet-300/45 dark:text-violet-400/15',
+        iconBg: 'bg-gradient-to-br from-violet-500 to-purple-600 text-white shadow-violet-500/25',
+        tagBg: 'bg-violet-100/90 text-violet-700 dark:bg-violet-950 dark:text-violet-300',
+        accentLine: 'bg-gradient-to-r from-violet-500 to-purple-500',
+        iconSvg: `<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-30 12 12)"/></svg>`
+      },
+      cs: {
+        label: 'Computing',
+        chartColor: '#0891b2',
+        cardBorder: 'border-cyan-200/90 dark:border-cyan-900/70',
+        headerBg: 'bg-gradient-to-r from-cyan-50 via-sky-50/70 to-white dark:from-cyan-950/60 dark:via-slate-900 dark:to-slate-900',
+        patternClass: 'pattern-stripes text-cyan-300/45 dark:text-cyan-400/15',
+        iconBg: 'bg-gradient-to-br from-cyan-500 to-sky-600 text-white shadow-cyan-500/25',
+        tagBg: 'bg-cyan-100/90 text-cyan-800 dark:bg-cyan-950 dark:text-cyan-300',
+        accentLine: 'bg-gradient-to-r from-cyan-500 to-sky-500',
+        iconSvg: `<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 7 3 12 8 17"/><polyline points="16 7 21 12 16 17"/><line x1="14" y1="5" x2="10" y2="19"/></svg>`
+      },
+      english: {
+        label: 'Literature',
+        chartColor: '#d97706',
+        cardBorder: 'border-amber-200/90 dark:border-amber-900/70',
+        headerBg: 'bg-gradient-to-r from-amber-50 via-orange-50/60 to-white dark:from-amber-950/50 dark:via-slate-900 dark:to-slate-900',
+        patternClass: 'pattern-dots text-amber-300/45 dark:text-amber-400/15',
+        iconBg: 'bg-gradient-to-br from-amber-500 to-orange-600 text-white shadow-amber-500/25',
+        tagBg: 'bg-amber-100/90 text-amber-800 dark:bg-amber-950 dark:text-amber-300',
+        accentLine: 'bg-gradient-to-r from-amber-500 to-orange-500',
+        iconSvg: `<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v18H4.5A2.5 2.5 0 0 1 2 18.5v-13Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v18h6.5a2.5 2.5 0 0 0 2.5-2.5v-13Z"/></svg>`
+      },
+      chemistry: {
+        label: 'Chemistry',
+        chartColor: '#0d9488',
+        cardBorder: 'border-teal-200/90 dark:border-teal-900/70',
+        headerBg: 'bg-gradient-to-r from-teal-50 via-emerald-50/60 to-white dark:from-teal-950/60 dark:via-slate-900 dark:to-slate-900',
+        patternClass: 'pattern-grid text-teal-300/45 dark:text-teal-400/15',
+        iconBg: 'bg-gradient-to-br from-teal-500 to-emerald-600 text-white shadow-teal-500/25',
+        tagBg: 'bg-teal-100/90 text-teal-800 dark:bg-teal-950 dark:text-teal-300',
+        accentLine: 'bg-gradient-to-r from-teal-500 to-emerald-500',
+        iconSvg: `<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6.2L4.6 18.4A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.7-2.6L14 9.2V3"/><path d="M7.5 15h9"/></svg>`
+      },
+      biology: {
+        label: 'Life Science',
+        chartColor: '#059669',
+        cardBorder: 'border-emerald-200/90 dark:border-emerald-900/70',
+        headerBg: 'bg-gradient-to-r from-emerald-50 via-lime-50/60 to-white dark:from-emerald-950/60 dark:via-slate-900 dark:to-slate-900',
+        patternClass: 'pattern-dots text-emerald-300/45 dark:text-emerald-400/15',
+        iconBg: 'bg-gradient-to-br from-emerald-500 to-green-600 text-white shadow-emerald-500/25',
+        tagBg: 'bg-emerald-100/90 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300',
+        accentLine: 'bg-gradient-to-r from-emerald-500 to-green-500',
+        iconSvg: `<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`
+      },
+      arts: {
+        label: 'Arts & Humanities',
+        chartColor: '#db2777',
+        cardBorder: 'border-pink-200/90 dark:border-pink-900/70',
+        headerBg: 'bg-gradient-to-r from-pink-50 via-rose-50/60 to-white dark:from-pink-950/50 dark:via-slate-900 dark:to-slate-900',
+        patternClass: 'pattern-stripes text-pink-300/45 dark:text-pink-400/15',
+        iconBg: 'bg-gradient-to-br from-pink-500 to-rose-600 text-white shadow-pink-500/25',
+        tagBg: 'bg-pink-100/90 text-pink-800 dark:bg-pink-950 dark:text-pink-300',
+        accentLine: 'bg-gradient-to-r from-pink-500 to-rose-500',
+        iconSvg: `<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".8" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".8" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".8" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".8" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-4.9-4.5-8.6-10-8.6Z"/></svg>`
+      }
+    };
+
+    const THEME_KEYS = Object.keys(SUBJECT_THEMES);
+
+    function detectThemeKey(name, index = 0) {
+      const lower = String(name || '').toLowerCase();
+      if (/math|calc|algebra|stat|geom|trig/.test(lower)) return 'math';
+      if (/phys|mech|optic|astro|elec/.test(lower)) return 'physics';
+      if (/comp|code|prog|data|algo|soft|cs\b|web|ai\b/.test(lower)) return 'cs';
+      if (/eng|lit|writ|hist|lang|phil|comm/.test(lower)) return 'english';
+      if (/chem|organic|lab/.test(lower)) return 'chemistry';
+      if (/bio|botan|zool|anat|med|env/.test(lower)) return 'biology';
+      if (/art|design|music|drama|econ|psych/.test(lower)) return 'arts';
+      return THEME_KEYS[index % THEME_KEYS.length];
+    }
+
+    const DEFAULT_SUBJECTS = [
+      { id: 1, name: 'Mathematics', type: 'lecture', theme: 'math', days: ['Mon', 'Wed', 'Fri'], attended: 0, total: 0, history: [] },
+      { id: 2, name: 'Physics', type: 'lecture', theme: 'physics', days: ['Tue', 'Thu'], attended: 0, total: 0, history: [] },
+      { id: 3, name: 'Computer Science', type: 'lecture', theme: 'cs', days: ['Mon', 'Tue', 'Thu'], attended: 0, total: 0, history: [] },
+      { id: 4, name: 'English', type: 'lecture', theme: 'english', days: ['Wed', 'Fri'], attended: 0, total: 0, history: [] },
+      { id: 5, name: 'Chemistry Lab', type: 'lab', theme: 'chemistry', days: ['Mon', 'Thu'], attended: 0, total: 0, history: [] }
+    ];
+
+    // WEB AUDIO SYNTHESIZED SOUND EFFECTS
+    let audioCtx = null;
+    function playSound(type) {
+      if (!soundEnabled) return;
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (type === 'attend') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(523.25, now);
+          osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.12);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+          osc.start(now);
+          osc.stop(now + 0.19);
+        } else if (type === 'miss') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(310, now);
+          osc.frequency.exponentialRampToValueAtTime(195, now + 0.16);
+          gain.gain.setValueAtTime(0.11, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+          osc.start(now);
+          osc.stop(now + 0.21);
+        } else if (type === 'celebrate') {
+          const notes = [523.25, 659.25, 783.99, 1046.5];
+          notes.forEach((freq, i) => {
+            const o = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            o.type = 'sine';
+            o.connect(g);
+            g.connect(audioCtx.destination);
+            const t = now + i * 0.065;
+            o.frequency.setValueAtTime(freq, t);
+            g.gain.setValueAtTime(0.1, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.2);
+            o.start(t);
+            o.stop(t + 0.21);
+          });
+        }
+      } catch (err) {}
+    }
+
+    function spawnFloatingBadge(event, text, isPositive) {
+      if (!event || typeof event.clientX !== 'number') return;
+      const el = document.createElement('div');
+      el.className = `float-badge ${
+        isPositive
+          ? 'bg-emerald-500 text-white shadow-lg shadow-emerald-500/30'
+          : 'bg-rose-500 text-white shadow-lg shadow-rose-500/30'
+      }`;
+      el.textContent = text;
+      el.style.left = `${event.clientX}px`;
+      el.style.top = `${event.clientY - 12}px`;
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 780);
+    }
+
+    // 1. STORAGE HELPERS
+    function loadSubjects() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return DEFAULT_SUBJECTS.map((s) => ({ ...s, days: [...s.days], history: [] }));
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          return parsed.map((s, idx) => ({
+            id: Number(s.id) || Date.now() + idx,
+            name: String(s.name || 'Subject'),
+            type: s.type === 'lab' ? 'lab' : 'lecture',
+            theme: SUBJECT_THEMES[s.theme] ? s.theme : detectThemeKey(s.name || '', idx),
+            days: Array.isArray(s.days) ? s.days.filter((d) => WEEKDAYS.includes(d)) : ['Mon', 'Wed', 'Fri'],
+            attended: Math.max(0, Number(s.attended) || 0),
+            total: Math.max(0, Number(s.total) || 0),
+            history: Array.isArray(s.history) ? s.history : []
+          }));
+        }
+      } catch (err) {}
+      return DEFAULT_SUBJECTS.map((s) => ({ ...s, days: [...s.days], history: [] }));
+    }
+
+    function loadTarget() {
+      try {
+        const saved = Number(localStorage.getItem(TARGET_STORAGE_KEY));
+        if (Number.isFinite(saved) && saved >= 50 && saved <= 100) return Math.round(saved);
+      } catch (err) {}
+      return 75;
+    }
+
+    function loadActivityLog() {
+      try {
+        const raw = localStorage.getItem(LOG_STORAGE_KEY);
+        if (!raw) return [];
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          return parsed.map((entry) => ({
+            ...entry,
+            count: Number(entry.count) || 1,
+            dateKey: entry.dateKey || (entry.timestamp ? toDateKey(new Date(entry.timestamp)) : TODAY_KEY)
+          }));
+        }
+      } catch (err) {}
+      return [];
+    }
+
+    function loadBool(key, fallback) {
+      try {
+        const val = localStorage.getItem(key);
+        if (val === null) return fallback;
+        return val === 'true';
+      } catch (err) {
+        return fallback;
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(subjects));
+        localStorage.setItem(TARGET_STORAGE_KEY, String(targetPercent));
+        localStorage.setItem(LOG_STORAGE_KEY, JSON.stringify(activityLog));
+        localStorage.setItem(DARK_STORAGE_KEY, String(isDarkMode));
+        localStorage.setItem(SOUND_STORAGE_KEY, String(soundEnabled));
+      } catch (err) {}
+    }
+
+    // 2. STATE
+    let subjects = loadSubjects();
+    let targetPercent = loadTarget();
+    let activityLog = loadActivityLog();
+    let isDarkMode = loadBool(DARK_STORAGE_KEY, false);
+    let soundEnabled = loadBool(SOUND_STORAGE_KEY, true);
+    let activeTab = 'subjects';
+    let selectedDayFilter = 'ALL';
+    let typeFilter = 'all';
+    let sortMode = 'default';
+    let newSubjectDays = ['Mon', 'Wed', 'Fri'];
+    let editingId = null;
+    let editError = '';
+    let lastAnimatedCard = { id: null, type: null };
+    let calYear = NOW.getFullYear();
+    let calMonth = NOW.getMonth();
+    let selectedDateKey = TODAY_KEY;
+    let toastTimer = null;
+    let attendanceChart = null;
+
+    // 3. DOM REFERENCES
+    const todayDateEl = document.getElementById('today-date');
+    const soundBtn = document.getElementById('sound-btn');
+    const soundLabel = document.getElementById('sound-label');
+    const darkModeBtn = document.getElementById('dark-mode-btn');
+    const darkModeLabel = document.getElementById('dark-mode-label');
+    const toastEl = document.getElementById('toast');
+    const exportCsvBtn = document.getElementById('export-csv-btn');
+    const resetAllBtn = document.getElementById('reset-all-btn');
+    const heroAura = document.getElementById('hero-aura');
+    const heroMoodPill = document.getElementById('hero-mood-pill');
+    const heroBeaconPing = document.getElementById('hero-beacon-ping');
+    const heroBeaconDot = document.getElementById('hero-beacon-dot');
+    const overallRingSvg = document.getElementById('overall-ring-svg');
+    const overallRingBar = document.getElementById('overall-ring-bar');
+    const overallPercentEl = document.getElementById('overall-percent');
+    const overallStatusTitle = document.getElementById('overall-status-title');
+    const overallStatusSub = document.getElementById('overall-status-sub');
+    const overallAttendedEl = document.getElementById('overall-attended');
+    const overallMissedEl = document.getElementById('overall-missed');
+    const overallTotalEl = document.getElementById('overall-total');
+    const targetSlider = document.getElementById('target-slider');
+    const targetValueEl = document.getElementById('target-value');
+    const targetSummaryLabel = document.getElementById('target-summary-label');
+    const chartTargetPill = document.getElementById('chart-target-pill');
+    const typeFilterSelect = document.getElementById('type-filter-select');
+    const sortSelect = document.getElementById('sort-select');
+    const tabSubjectsBtn = document.getElementById('tab-subjects-btn');
+    const tabInsightsBtn = document.getElementById('tab-insights-btn');
+    const viewSubjects = document.getElementById('view-subjects');
+    const viewInsights = document.getElementById('view-insights');
+    const dayFilterBarEl = document.getElementById('day-filter-bar');
+    const subjectListEl = document.getElementById('subject-list');
+    const addSubjectForm = document.getElementById('add-subject-form');
+    const subjectInput = document.getElementById('subject-input');
+    const subjectTypeSelect = document.getElementById('subject-type-select');
+    const themeSelect = document.getElementById('theme-select');
+    const newSubjectDaysEl = document.getElementById('new-subject-days');
+    const formErrorEl = document.getElementById('form-error');
+    const calPrevBtn = document.getElementById('cal-prev-btn');
+    const calNextBtn = document.getElementById('cal-next-btn');
+    const calMonthLabel = document.getElementById('cal-month-label');
+    const calendarGridEl = document.getElementById('calendar-grid');
+    const selectedDateTitle = document.getElementById('selected-date-title');
+    const selectedDateSummary = document.getElementById('selected-date-summary');
+    const selectedDateEntries = document.getElementById('selected-date-entries');
+    const calLogSubject = document.getElementById('cal-log-subject');
+    const calLogAttend1Btn = document.getElementById('cal-log-attend1-btn');
+    const calLogAttend2Btn = document.getElementById('cal-log-attend2-btn');
+    const calLogMissBtn = document.getElementById('cal-log-miss-btn');
+    const chartCanvas = document.getElementById('attendance-chart');
+    const simSubjectSelect = document.getElementById('sim-subject-select');
+    const simAttendSlider = document.getElementById('sim-attend-slider');
+    const simMissSlider = document.getElementById('sim-miss-slider');
+    const simAttendVal = document.getElementById('sim-attend-val');
+    const simMissVal = document.getElementById('sim-miss-val');
+    const simResultPct = document.getElementById('sim-result-pct');
+    const simResultNote = document.getElementById('sim-result-note');
+    const activityLogListEl = document.getElementById('activity-log-list');
+    const clearLogBtn = document.getElementById('clear-log-btn');
+    const backupJsonBtn = document.getElementById('backup-json-btn');
+    const restoreJsonInput = document.getElementById('restore-json-input');
+
+    todayDateEl.textContent = NOW.toLocaleDateString(undefined, {
+      weekday: 'long',
+      month: 'short',
+      day: 'numeric',
+      year: 'numeric'
+    });
+
+    targetSlider.value = String(targetPercent);
+
+    function applyPreferences() {
+      document.documentElement.classList.toggle('dark', isDarkMode);
+      darkModeLabel.textContent = isDarkMode ? 'Light' : 'Dark';
+      soundLabel.textContent = soundEnabled ? 'SFX On' : 'Muted';
+    }
+
+    function showToast(message) {
+      if (toastTimer) clearTimeout(toastTimer);
+      toastEl.textContent = message;
+      toastEl.classList.remove('hidden');
+      toastTimer = setTimeout(() => {
+        toastEl.classList.add('hidden');
+      }, 2800);
+    }
+
+    function celebrateBurst(big = false) {
+      if (typeof confetti !== 'function') return;
+      try {
+        confetti({
+          particleCount: big ? 65 : 22,
+          spread: big ? 75 : 48,
+          origin: { y: 0.72 },
+          colors: ['#10b981', '#34d399', '#6366f1', '#fbbf24']
+        });
+      } catch (err) {}
+    }
+
+    function escapeHtml(text) {
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function calcPercentage(attended, total) {
+      if (total === 0) return null;
+      return Math.round((attended / total) * 100);
+    }
+
+    function getStreak(history) {
+      if (!Array.isArray(history) || history.length === 0) return 0;
+      let count = 0;
+      for (let i = history.length - 1; i >= 0; i -= 1) {
+        if (history[i] === 'attended' || history[i] === 'attended2') count += 1;
+        else break;
+      }
+      return count;
+    }
+
+    function formatTimestamp(isoString) {
+      try {
+        return new Date(isoString).toLocaleString(undefined, {
+          month: 'short',
+          day: 'numeric',
+          hour: 'numeric',
+          minute: '2-digit'
+        });
+      } catch (err) {
+        return '';
+      }
+    }
+
+    function getStatusStyle(percent) {
+      if (percent === null) {
+        return {
+          zone: 'empty',
+          badge: 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
+          barClass: 'bg-slate-300 dark:bg-slate-600',
+          tip: 'text-slate-500 dark:text-slate-400',
+          ring: 'stroke-slate-300 dark:stroke-slate-700',
+          statusLabel: 'No classes yet'
+        };
+      }
+      if (percent >= targetPercent) {
+        return {
+          zone: 'safe',
+          badge: 'bg-emerald-100 text-emerald-800 ring-1 ring-emerald-300/70 dark:bg-emerald-950 dark:text-emerald-300 dark:ring-emerald-800',
+          barClass: 'bar-safe',
+          tip: 'text-emerald-700 dark:text-emerald-400',
+          ring: 'stroke-emerald-500',
+          statusLabel: percent >= 90 ? `${percent}% · Boss` : `${percent}% · Safe`
+        };
+      }
+      if (percent >= targetPercent - 15) {
+        return {
+          zone: 'warn',
+          badge: 'bg-amber-100 text-amber-800 ring-1 ring-amber-300/70 dark:bg-amber-950 dark:text-amber-300 dark:ring-amber-800',
+          barClass: 'bar-warn',
+          tip: 'text-amber-700 dark:text-amber-400',
+          ring: 'stroke-amber-500',
+          statusLabel: `${percent}% · Close`
+        };
+      }
+      return {
+        zone: 'danger',
+        badge: 'bg-rose-100 text-rose-800 ring-1 ring-rose-300/80 dark:bg-rose-950 dark:text-rose-300 dark:ring-rose-800',
+        barClass: 'bar-danger',
+        tip: 'text-rose-700 dark:text-rose-400',
+        ring: 'stroke-rose-500',
+        statusLabel: `${percent}% · Danger`
+      };
+    }
+
+    function getTargetGuidance(attended, total, target) {
+      if (total === 0) {
+        return 'Tap + Attended, +2, or + Missed (or Edit to add past classes).';
+      }
+
+      if (100 * attended >= target * total) {
+        const canMiss = Math.max(0, Math.floor((100 * attended) / target - total));
+        if (canMiss === 0) {
+          return `Right on the edge — attend the next class to hold ${target}%.`;
+        }
+        const label = canMiss === 1 ? '1 class' : `${canMiss} classes`;
+        return `Safe zone! You can skip ${label} and still stay at ${target}%+.`;
+      }
+
+      if (target === 100) {
+        return '100% is no longer reachable after a missed class.';
+      }
+
+      const needToAttend = Math.ceil((target * total - 100 * attended) / (100 - target));
+      const label = needToAttend === 1 ? '1 class' : `${needToAttend} classes`;
+      return `Warning: Attend the next ${label} straight to hit ${target}%.`;
+    }
+
+    function showFormError(message) {
+      if (!message) {
+        formErrorEl.textContent = '';
+        formErrorEl.classList.add('hidden');
+        return;
+      }
+      formErrorEl.textContent = message;
+      formErrorEl.classList.remove('hidden');
+    }
+
+    function getVisibleSubjects() {
+      let list = subjects;
+      if (typeFilter !== 'all') {
+        list = list.filter((s) => s.type === typeFilter);
+      }
+      if (selectedDayFilter !== 'ALL') {
+        const activeDay = selectedDayFilter === 'TODAY' ? TODAY_DAY : selectedDayFilter;
+        list = list.filter((s) => Array.isArray(s.days) && s.days.includes(activeDay));
+      }
+
+      const copy = [...list];
+      if (sortMode === 'lowest') {
+        copy.sort((a, b) => {
+          const pa = calcPercentage(a.attended, a.total);
+          const pb = calcPercentage(b.attended, b.total);
+          if (pa === null && pb === null) return 0;
+          if (pa === null) return 1;
+          if (pb === null) return -1;
+          return pa - pb;
+        });
+      } else if (sortMode === 'highest') {
+        copy.sort((a, b) => {
+          const pa = calcPercentage(a.attended, a.total);
+          const pb = calcPercentage(b.attended, b.total);
+          if (pa === null && pb === null) return 0;
+          if (pa === null) return 1;
+          if (pb === null) return -1;
+          return pb - pa;
+        });
+      } else if (sortMode === 'name') {
+        copy.sort((a, b) => a.name.localeCompare(b.name));
+      }
+      return copy;
+    }
+
+    // Core action helper used by both subject cards and Calendar Back-Log
+    function recordAttendance(subject, action, dateKey, clickEvent = null) {
+      const prevPct = calcPercentage(subject.attended, subject.total);
+      const isDouble = action === 'attended2';
+      const isAttended = action === 'attended' || isDouble;
+      const step = isDouble ? 2 : 1;
+
+      if (isAttended) {
+        subject.attended += step;
+        subject.total += step;
+        subject.history.push(isDouble ? 'attended2' : 'attended');
+        activityLog.unshift({
+          subjectId: subject.id,
+          subjectName: subject.name,
+          status: 'attended',
+          count: step,
+          dateKey,
+          timestamp: new Date().toISOString()
+        });
+        activityLog = activityLog.slice(0, 120);
+
+        const nextPct = calcPercentage(subject.attended, subject.total);
+        lastAnimatedCard = { id: subject.id, type: 'pop' };
+        if (clickEvent) spawnFloatingBadge(clickEvent, isDouble ? '+2 Lab/Double' : '+1 Attended', true);
+
+        if ((prevPct === null || prevPct < targetPercent) && nextPct >= targetPercent) {
+          playSound('celebrate');
+          celebrateBurst(true);
+          showToast(`${subject.name} is in the Safe Zone (${nextPct}%)!`);
+        } else if (nextPct >= targetPercent) {
+          playSound('attend');
+          celebrateBurst(false);
+        } else {
+          playSound('attend');
+        }
+      } else if (action === 'missed') {
+        subject.total += 1;
+        subject.history.push('missed');
+        activityLog.unshift({
+          subjectId: subject.id,
+          subjectName: subject.name,
+          status: 'missed',
+          count: 1,
+          dateKey,
+          timestamp: new Date().toISOString()
+        });
+        activityLog = activityLog.slice(0, 120);
+
+        const nextPct = calcPercentage(subject.attended, subject.total);
+        lastAnimatedCard = { id: subject.id, type: 'shake' };
+        if (clickEvent) spawnFloatingBadge(clickEvent, 'Missed', false);
+        playSound('miss');
+
+        if (prevPct !== null && prevPct >= targetPercent && nextPct < targetPercent) {
+          showToast(`Careful! ${subject.name} dropped below ${targetPercent}%.`);
+        }
+      }
+    }
+
+    // MONTHLY CALENDAR RENDERER
+    function renderCalendar() {
+      const monthDate = new Date(calYear, calMonth, 1);
+      calMonthLabel.textContent = monthDate.toLocaleDateString(undefined, {
+        month: 'long',
+        year: 'numeric'
+      });
+
+      // Group activity log by dateKey
+      const byDate = {};
+      activityLog.forEach((entry) => {
+        const key = entry.dateKey || toDateKey(new Date(entry.timestamp));
+        if (!byDate[key]) byDate[key] = [];
+        byDate[key].push(entry);
+      });
+
+      const firstDayMonIndex = (monthDate.getDay() + 6) % 7; // Mon=0 .. Sun=6
+      const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+
+      let cellsHtml = '';
+      for (let i = 0; i < firstDayMonIndex; i += 1) {
+        cellsHtml += `<div class="h-10 rounded-xl"></div>`;
+      }
+
+      for (let day = 1; day <= daysInMonth; day += 1) {
+        const key = `${calYear}-${String(calMonth + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+        const entries = byDate[key] || [];
+        const isToday = key === TODAY_KEY;
+        const isSelected = key === selectedDateKey;
+
+        let dotHtml = '<span class="h-1.5 w-1.5 rounded-full bg-transparent"></span>';
+        let tintCls = 'bg-slate-50/70 hover:bg-slate-100 dark:bg-slate-800/50 dark:hover:bg-slate-800';
+
+        if (entries.length > 0) {
+          const hasAtt = entries.some((e) => e.status === 'attended');
+          const hasMiss = entries.some((e) => e.status === 'missed');
+          if (hasAtt && !hasMiss) {
+            dotHtml = '<span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>';
+            tintCls = 'bg-emerald-50/90 hover:bg-emerald-100/80 dark:bg-emerald-950/50 dark:hover:bg-emerald-950/80';
+          } else if (hasMiss && !hasAtt) {
+            dotHtml = '<span class="h-1.5 w-1.5 rounded-full bg-rose-500"></span>';
+            tintCls = 'bg-rose-50/90 hover:bg-rose-100/80 dark:bg-rose-950/50 dark:hover:bg-rose-950/80';
+          } else {
+            dotHtml = '<span class="h-1.5 w-1.5 rounded-full bg-amber-500"></span>';
+            tintCls = 'bg-amber-50/90 hover:bg-amber-100/80 dark:bg-amber-950/50 dark:hover:bg-amber-950/80';
+          }
+        }
+
+        const ringCls = isSelected
+          ? 'ring-2 ring-indigo-600 dark:ring-indigo-400'
+          : isToday
+          ? 'ring-1 ring-indigo-400/70'
+          : '';
+
+        cellsHtml += `
+          <button
+            type="button"
+            data-cal-date="${key}"
+            class="cal-day-btn flex h-10 flex-col items-center justify-center gap-0.5 rounded-xl text-xs font-bold text-slate-700 transition active:scale-95 dark:text-slate-200 ${tintCls} ${ringCls}"
+          >
+            <span>${day}</span>
+            ${dotHtml}
+          </button>
+        `;
+      }
+
+      calendarGridEl.innerHTML = cellsHtml;
+
+      // Render Selected Day Panel
+      selectedDateTitle.textContent =
+        selectedDateKey === TODAY_KEY
+          ? `Today · ${formatDateKeyLabel(selectedDateKey)}`
+          : formatDateKeyLabel(selectedDateKey);
+
+      const dayEntries = byDate[selectedDateKey] || [];
+      selectedDateSummary.textContent =
+        dayEntries.length === 0 ? 'No logs' : `${dayEntries.length} ${dayEntries.length === 1 ? 'entry' : 'entries'}`;
+
+      if (dayEntries.length === 0) {
+        selectedDateEntries.innerHTML = `
+          <li class="text-xs text-slate-400 dark:text-slate-500">Nothing logged on this date yet.</li>
+        `;
+      } else {
+        selectedDateEntries.innerHTML = dayEntries
+          .map((entry) => {
+            const isAtt = entry.status === 'attended';
+            const badgeCls = isAtt
+              ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300'
+              : 'bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-300';
+            const label = isAtt
+              ? entry.count === 2
+                ? '+2 Attended'
+                : '+1 Attended'
+              : 'Missed';
+            return `
+              <li class="flex items-center justify-between gap-2 rounded-xl bg-white px-3 py-1.5 text-xs shadow-sm dark:bg-slate-900">
+                <span class="truncate font-semibold text-slate-800 dark:text-slate-100">${escapeHtml(entry.subjectName)}</span>
+                <span class="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold ${badgeCls}">${label}</span>
+              </li>
+            `;
+          })
+          .join('');
+      }
+
+      // Populate Quick Back-Log Subject Dropdown
+      if (subjects.length === 0) {
+        calLogSubject.innerHTML = '<option value="">No subjects</option>';
+        calLogAttend1Btn.disabled = true;
+        calLogAttend2Btn.disabled = true;
+        calLogMissBtn.disabled = true;
+      } else {
+        const prev = Number(calLogSubject.value);
+        const valid = subjects.some((s) => s.id === prev) ? prev : subjects[0].id;
+        calLogSubject.innerHTML = subjects
+          .map((s) => `<option value="${s.id}" ${s.id === valid ? 'selected' : ''}>${escapeHtml(s.name)}</option>`)
+          .join('');
+        calLogAttend1Btn.disabled = false;
+        calLogAttend2Btn.disabled = false;
+        calLogMissBtn.disabled = false;
+      }
+    }
+
+    function renderSimulator() {
+      if (subjects.length === 0) {
+        simSubjectSelect.innerHTML = '<option value="">No subjects</option>';
+        simResultPct.textContent = '—';
+        simResultNote.textContent = 'Add a subject first to simulate scenarios.';
+        return;
+      }
+
+      const prevSelected = Number(simSubjectSelect.value);
+      const validSelection = subjects.some((s) => s.id === prevSelected) ? prevSelected : subjects[0].id;
+
+      simSubjectSelect.innerHTML = subjects
+        .map((s) => `<option value="${s.id}" ${s.id === validSelection ? 'selected' : ''}>${escapeHtml(s.name)}</option>`)
+        .join('');
+
+      const subj = subjects.find((s) => s.id === Number(simSubjectSelect.value)) || subjects[0];
+      const addAttend = Number(simAttendSlider.value);
+      const addMiss = Number(simMissSlider.value);
+
+      simAttendVal.textContent = `${addAttend} ${addAttend === 1 ? 'class' : 'classes'}`;
+      simMissVal.textContent = `${addMiss} ${addMiss === 1 ? 'class' : 'classes'}`;
+
+      const futureAttended = subj.attended + addAttend;
+      const futureTotal = subj.total + addAttend + addMiss;
+      const futurePct = calcPercentage(futureAttended, futureTotal);
+
+      if (futurePct === null) {
+        simResultPct.textContent = '—';
+        simResultPct.className = 'text-2xl font-black text-slate-400';
+        simResultNote.textContent = `Move a slider to preview ${subj.name}.`;
+        return;
+      }
+
+      simResultPct.textContent = `${futurePct}%`;
+      if (futurePct >= targetPercent) {
+        simResultPct.className = 'text-2xl font-black text-emerald-600 dark:text-emerald-400';
+        simResultNote.textContent = `${subj.name}: ${futureAttended}/${futureTotal} — Safe above ${targetPercent}%!`;
+      } else {
+        simResultPct.className = 'text-2xl font-black text-rose-600 dark:text-rose-400';
+        simResultNote.textContent = `${subj.name}: ${futureAttended}/${futureTotal} — Below your ${targetPercent}% goal.`;
+      }
+    }
+
+    const targetLinePlugin = {
+      id: 'targetLine',
+      afterDatasetsDraw(chart) {
+        const { ctx, chartArea, scales } = chart;
+        if (!chartArea || !scales.y) return;
+        const yPos = scales.y.getPixelForValue(targetPercent);
+        const lineColor = isDarkMode ? '#818cf8' : '#4f46e5';
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.setLineDash([6, 4]);
+        ctx.lineWidth = 1.75;
+        ctx.strokeStyle = lineColor;
+        ctx.moveTo(chartArea.left, yPos);
+        ctx.lineTo(chartArea.right, yPos);
+        ctx.stroke();
+
+        ctx.setLineDash([]);
+        ctx.fillStyle = lineColor;
+        ctx.font = '700 11px Inter, sans-serif';
+        ctx.textAlign = 'right';
+        ctx.fillText(`Target ${targetPercent}%`, chartArea.right - 4, Math.max(chartArea.top + 12, yPos - 6));
+        ctx.restore();
+      }
+    };
+
+    function renderChart() {
+      if (typeof Chart === 'undefined' || !chartCanvas || activeTab !== 'insights') return;
+
+      const labels = subjects.map((s) => (s.name.length > 14 ? `${s.name.slice(0, 13)}…` : s.name));
+      const data = subjects.map((s) => {
+        const pct = calcPercentage(s.attended, s.total);
+        return pct === null ? 0 : pct;
+      });
+      const bgColors = subjects.map((s, idx) => {
+        if (s.total === 0) return isDarkMode ? '#334155' : '#e2e8f0';
+        const themeKey = SUBJECT_THEMES[s.theme] ? s.theme : detectThemeKey(s.name, idx);
+        return SUBJECT_THEMES[themeKey].chartColor;
+      });
+
+      const tickColor = isDarkMode ? '#94a3b8' : '#64748b';
+      const xTickColor = isDarkMode ? '#cbd5e1' : '#475569';
+      const gridColor = isDarkMode ? '#1e293b' : '#f1f5f9';
+
+      if (!attendanceChart) {
+        attendanceChart = new Chart(chartCanvas, {
+          type: 'bar',
+          data: {
+            labels,
+            datasets: [
+              {
+                label: 'Attendance %',
+                data,
+                backgroundColor: bgColors,
+                borderRadius: 10,
+                maxBarThickness: 44
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            animation: { duration: 300 },
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label(context) {
+                    const subj = subjects[context.dataIndex];
+                    if (!subj || subj.total === 0) return 'No classes logged yet';
+                    return `${context.parsed.y}% (${subj.attended}/${subj.total} classes)`;
+                  }
+                }
+              }
+            },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 100,
+                ticks: {
+                  stepSize: 25,
+                  callback: (val) => `${val}%`,
+                  color: tickColor,
+                  font: { size: 11 }
+                },
+                grid: { color: gridColor }
+              },
+              x: {
+                ticks: {
+                  color: xTickColor,
+                  font: { size: 11, weight: '600' }
+                },
+                grid: { display: false }
+              }
+            }
+          },
+          plugins: [targetLinePlugin]
+        });
+      } else {
+        attendanceChart.data.labels = labels;
+        attendanceChart.data.datasets[0].data = data;
+        attendanceChart.data.datasets[0].backgroundColor = bgColors;
+        attendanceChart.options.scales.y.ticks.color = tickColor;
+        attendanceChart.options.scales.y.grid.color = gridColor;
+        attendanceChart.options.scales.x.ticks.color = xTickColor;
+        attendanceChart.update();
+      }
+    }
+
+    function renderNewSubjectDays() {
+      newSubjectDaysEl.innerHTML = WEEKDAYS.map((day) => {
+        const active = newSubjectDays.includes(day);
+        const cls = active
+          ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+          : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700 dark:hover:bg-slate-700';
+        return `
+          <button
+            type="button"
+            data-new-day="${day}"
+            class="new-day-btn rounded-lg border px-2.5 py-1 text-[11px] font-bold transition ${cls}"
+          >
+            ${day}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderDayFilterBar() {
+      const todayCount = subjects.filter((s) => Array.isArray(s.days) && s.days.includes(TODAY_DAY)).length;
+      const items = [
+        { key: 'ALL', label: `All (${subjects.length})` },
+        { key: 'TODAY', label: `Today · ${TODAY_DAY} (${todayCount})` },
+        ...WEEKDAYS.map((d) => ({ key: d, label: d }))
+      ];
+
+      dayFilterBarEl.innerHTML = items
+        .map((item) => {
+          const active = selectedDayFilter === item.key;
+          const cls = active
+            ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm shadow-indigo-500/20'
+            : 'bg-white/90 text-slate-600 border-slate-200 hover:bg-slate-100 dark:bg-slate-900 dark:text-slate-300 dark:border-slate-700 dark:hover:bg-slate-800';
+          return `
+            <button
+              type="button"
+              role="tab"
+              aria-selected="${active ? 'true' : 'false'}"
+              data-filter-day="${item.key}"
+              class="day-filter-btn rounded-full border px-3 py-1 text-xs font-bold transition active:scale-95 ${cls}"
+            >
+              ${item.label}
+            </button>
+          `;
+        })
+        .join('');
+    }
+
+    function renderActivityLog() {
+      clearLogBtn.disabled = activityLog.length === 0;
+
+      if (activityLog.length === 0) {
+        activityLogListEl.innerHTML = `
+          <li class="py-5 text-center text-xs text-slate-400 dark:text-slate-500">
+            No classes logged yet. Tap <strong>+ Attended</strong>, <strong>+2</strong>, or <strong>+ Missed</strong> on any subject.
+          </li>
+        `;
+        return;
+      }
+
+      activityLogListEl.innerHTML = activityLog
+        .slice(0, 15)
+        .map((entry) => {
+          const isAttended = entry.status === 'attended';
+          const badgeClass = isAttended
+            ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300'
+            : 'bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-300';
+          const badgeText = isAttended
+            ? entry.count === 2
+              ? '+2 Attended'
+              : 'Attended'
+            : 'Missed';
+          const dateText = entry.dateKey ? formatDateKeyLabel(entry.dateKey) : formatTimestamp(entry.timestamp);
+
+          return `
+            <li class="flex items-center justify-between gap-3 py-2.5">
+              <div class="min-w-0">
+                <p class="truncate text-sm font-semibold text-slate-800 dark:text-slate-100">${escapeHtml(entry.subjectName)}</p>
+                <p class="text-[11px] text-slate-400 dark:text-slate-500">${escapeHtml(dateText)}</p>
+              </div>
+              <span class="shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-bold ${badgeClass}">
+                ${badgeText}
+              </span>
+            </li>
+          `;
+        })
+        .join('');
+    }
+
+    function renderTabs() {
+      const isSubjects = activeTab === 'subjects';
+      viewSubjects.classList.toggle('hidden', !isSubjects);
+      viewInsights.classList.toggle('hidden', isSubjects);
+
+      tabSubjectsBtn.className = isSubjects
+        ? 'app-tab-btn rounded-xl bg-indigo-600 py-2 text-xs font-bold text-white shadow-sm transition'
+        : 'app-tab-btn rounded-xl py-2 text-xs font-bold text-slate-600 transition hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800';
+
+      tabInsightsBtn.className = !isSubjects
+        ? 'app-tab-btn rounded-xl bg-indigo-600 py-2 text-xs font-bold text-white shadow-sm transition'
+        : 'app-tab-btn rounded-xl py-2 text-xs font-bold text-slate-600 transition hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800';
+    }
+
+    // 4. MAIN RENDER FUNCTION
+    function render() {
+      applyPreferences();
+      renderTabs();
+      renderNewSubjectDays();
+      renderDayFilterBar();
+
+      targetValueEl.textContent = `${targetPercent}%`;
+      chartTargetPill.textContent = `Target: ${targetPercent}%`;
+      targetSummaryLabel.textContent = `Target: ${targetPercent}% · Auto-saved`;
+
+      const totalAttended = subjects.reduce((sum, s) => sum + s.attended, 0);
+      const totalClasses = subjects.reduce((sum, s) => sum + s.total, 0);
+      const totalMissed = Math.max(0, totalClasses - totalAttended);
+      const overallPct = calcPercentage(totalAttended, totalClasses);
+      const overallStyle = getStatusStyle(overallPct);
+
+      overallAttendedEl.textContent = totalAttended;
+      overallMissedEl.textContent = totalMissed;
+      overallTotalEl.textContent = totalClasses;
+      overallPercentEl.textContent = overallPct === null ? '—' : `${overallPct}%`;
+
+      const ringPct = overallPct === null ? 0 : overallPct;
+      const offset = RING_CIRCUMFERENCE - (ringPct / 100) * RING_CIRCUMFERENCE;
+      overallRingBar.style.strokeDashoffset = String(offset);
+      overallRingBar.setAttribute('class', `transition-all duration-700 ease-out ${overallStyle.ring}`);
+
+      overallRingSvg.classList.remove('ring-glow-safe', 'ring-glow-danger');
+      if (overallPct === null) {
+        heroAura.className = 'pointer-events-none absolute -top-16 -right-16 h-44 w-44 rounded-full bg-indigo-400/15 blur-3xl transition-colors duration-500';
+        heroMoodPill.className = 'inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200';
+        heroBeaconPing.className = 'beacon-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75';
+        heroBeaconDot.className = 'relative inline-flex h-2 w-2 rounded-full bg-indigo-500';
+        overallStatusTitle.textContent = 'Ready to Track';
+        overallStatusSub.textContent = `Tap + Attended, +2, or + Missed below to track toward ${targetPercent}%.`;
+      } else if (overallPct >= targetPercent) {
+        overallRingSvg.classList.add('ring-glow-safe');
+        heroAura.className = 'pointer-events-none absolute -top-16 -right-16 h-48 w-48 rounded-full bg-emerald-400/25 blur-3xl transition-colors duration-500';
+        heroMoodPill.className = 'inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-bold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300';
+        heroBeaconPing.className = 'beacon-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-80';
+        heroBeaconDot.className = 'relative inline-flex h-2 w-2 rounded-full bg-emerald-500';
+        overallStatusTitle.textContent = overallPct >= 90 ? 'Legendary Mode' : 'Safe Zone · Cruising';
+        overallStatusSub.textContent = getTargetGuidance(totalAttended, totalClasses, targetPercent);
+      } else if (overallPct >= targetPercent - 15) {
+        heroAura.className = 'pointer-events-none absolute -top-16 -right-16 h-48 w-48 rounded-full bg-amber-400/25 blur-3xl transition-colors duration-500';
+        heroMoodPill.className = 'inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-800 dark:bg-amber-950 dark:text-amber-300';
+        heroBeaconPing.className = 'beacon-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-80';
+        heroBeaconDot.className = 'relative inline-flex h-2 w-2 rounded-full bg-amber-500';
+        overallStatusTitle.textContent = 'Caution · Almost There';
+        overallStatusSub.textContent = getTargetGuidance(totalAttended, totalClasses, targetPercent);
+      } else {
+        overallRingSvg.classList.add('ring-glow-danger');
+        heroAura.className = 'pointer-events-none absolute -top-16 -right-16 h-48 w-48 rounded-full bg-rose-500/25 blur-3xl transition-colors duration-500';
+        heroMoodPill.className = 'inline-flex items-center gap-1.5 rounded-full bg-rose-100 px-2.5 py-0.5 text-[11px] font-bold text-rose-800 dark:bg-rose-950 dark:text-rose-300';
+        heroBeaconPing.className = 'beacon-ping absolute inline-flex h-full w-full rounded-full bg-rose-500 opacity-80';
+        heroBeaconDot.className = 'relative inline-flex h-2 w-2 rounded-full bg-rose-600';
+        overallStatusTitle.textContent = 'Danger Zone · Comeback Time';
+        overallStatusSub.textContent = getTargetGuidance(totalAttended, totalClasses, targetPercent);
+      }
+
+      const visibleSubjects = getVisibleSubjects();
+
+      if (subjects.length === 0) {
+        subjectListEl.innerHTML = `
+          <li class="rounded-3xl border border-dashed border-slate-300 bg-white p-8 text-center dark:border-slate-700 dark:bg-slate-900">
+            <p class="text-sm font-bold text-slate-600 dark:text-slate-300">No subjects yet.</p>
+            <p class="mt-1 text-xs text-slate-400 dark:text-slate-500">Add your first subject or lab below to start tracking.</p>
+          </li>
+        `;
+      } else if (visibleSubjects.length === 0) {
+        subjectListEl.innerHTML = `
+          <li class="rounded-3xl border border-dashed border-slate-300 bg-white p-8 text-center dark:border-slate-700 dark:bg-slate-900">
+            <p class="text-sm font-bold text-slate-600 dark:text-slate-300">No matching classes found.</p>
+            <p class="mt-1 text-xs text-slate-400 dark:text-slate-500">Try switching the day or Lecture/Lab filter above.</p>
+          </li>
+        `;
+      } else {
+        subjectListEl.innerHTML = visibleSubjects
+          .map((subject, idx) => {
+            const themeKey = SUBJECT_THEMES[subject.theme] ? subject.theme : detectThemeKey(subject.name, idx);
+            const theme = SUBJECT_THEMES[themeKey];
+            const isLab = subject.type === 'lab';
+            const pct = calcPercentage(subject.attended, subject.total);
+            const style = getStatusStyle(pct);
+            const barWidth = pct === null ? 0 : pct;
+            const guidance = getTargetGuidance(subject.attended, subject.total, targetPercent);
+            const canUndo = subject.history.length > 0;
+            const streak = getStreak(subject.history);
+            const isEditing = editingId === subject.id;
+            const subjectDays = Array.isArray(subject.days) ? subject.days : [];
+
+            const cardAnim =
+              lastAnimatedCard.id === subject.id
+                ? lastAnimatedCard.type === 'pop'
+                  ? 'anim-pop'
+                  : 'anim-shake'
+                : '';
+
+            const dayBadges = subjectDays.length > 0
+              ? subjectDays
+                  .map((d) => {
+                    const isToday = d === TODAY_DAY;
+                    const badgeCls = isToday
+                      ? 'bg-indigo-600 text-white shadow-sm'
+                      : 'bg-white/85 text-slate-600 border border-slate-200/80 dark:bg-slate-800/80 dark:text-slate-300 dark:border-slate-700';
+                    return `<span class="rounded-md px-1.5 py-0.5 text-[10px] font-bold ${badgeCls}">${d}</span>`;
+                  })
+                  .join('')
+              : `<span class="text-[10px] text-slate-400">No days set</span>`;
+
+            const typeBadge = isLab
+              ? `<span class="rounded-md bg-fuchsia-100 px-1.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-fuchsia-700 dark:bg-fuchsia-950 dark:text-fuchsia-300">Lab · 2h</span>`
+              : `<span class="hidden rounded-md px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide sm:inline-block ${theme.tagBg}">${theme.label}</span>`;
+
+            const streakBadge = streak >= 2
+              ? `<span class="rounded-md bg-orange-100 px-1.5 py-0.5 text-[10px] font-extrabold text-orange-700 dark:bg-orange-950 dark:text-orange-300">🔥 ${streak}</span>`
+              : '';
+
+            const editPanel = isEditing
+              ? `
+                <form class="edit-counts-form mt-3.5 rounded-2xl border border-slate-200 bg-slate-50 p-3.5 dark:border-slate-700 dark:bg-slate-800/70" data-id="${subject.id}">
+                  <p class="mb-2 text-xs font-bold text-slate-700 dark:text-slate-200">Edit counts, type, style &amp; schedule</p>
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <label class="block">
+                      <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Attended</span>
+                      <input
+                        type="number"
+                        name="attended"
+                        min="0"
+                        max="999"
+                        value="${subject.attended}"
+                        required
+                        class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+                      />
+                    </label>
+                    <label class="block">
+                      <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Total classes</span>
+                      <input
+                        type="number"
+                        name="total"
+                        min="0"
+                        max="999"
+                        value="${subject.total}"
+                        required
+                        class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+                      />
+                    </label>
+                  </div>
+                  <div class="mt-2.5 grid grid-cols-2 gap-2.5">
+                    <label class="block">
+                      <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Class type</span>
+                      <select
+                        name="type"
+                        class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-800 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+                      >
+                        <option value="lecture" ${!isLab ? 'selected' : ''}>Lecture (1h)</option>
+                        <option value="lab" ${isLab ? 'selected' : ''}>Lab / Practical (2h)</option>
+                      </select>
+                    </label>
+                    <label class="block">
+                      <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Card style</span>
+                      <select
+                        name="theme"
+                        class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-800 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+                      >
+                        ${THEME_KEYS.map((key) => `<option value="${key}" ${key === themeKey ? 'selected' : ''}>${SUBJECT_THEMES[key].label}</option>`).join('')}
+                      </select>
+                    </label>
+                  </div>
+                  <div class="mt-3">
+                    <span class="block text-[11px] font-semibold text-slate-500 dark:text-slate-400">Class days</span>
+                    <div class="mt-1.5 flex flex-wrap gap-1.5">
+                      ${WEEKDAYS.map((day) => {
+                        const checked = subjectDays.includes(day);
+                        return `
+                          <label class="inline-flex cursor-pointer items-center gap-1 rounded-lg border border-slate-200 bg-white px-2 py-1 text-[11px] font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300">
+                            <input type="checkbox" name="days" value="${day}" ${checked ? 'checked' : ''} class="accent-indigo-600" />
+                            <span>${day}</span>
+                          </label>
+                        `;
+                      }).join('')}
+                    </div>
+                  </div>
+                  ${editError ? `<p class="mt-2 text-xs font-semibold text-rose-600 dark:text-rose-400">${escapeHtml(editError)}</p>` : ''}
+                  <div class="mt-3 flex items-center justify-end gap-2">
+                    <button
+                      type="button"
+                      data-id="${subject.id}"
+                      data-action="cancel-edit"
+                      class="subject-btn rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+                    >
+                      Cancel
+                    </button>
+                    <button
+                      type="submit"
+                      class="rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-bold text-white shadow-sm transition hover:bg-indigo-700"
+                    >
+                      Save Changes
+                    </button>
+                  </div>
+                </form>
+              `
+              : '';
+
+            return `
+              <li class="${cardAnim} overflow-hidden rounded-3xl border ${theme.cardBorder} bg-white/95 shadow-sm transition-all duration-200 hover:shadow-md dark:bg-slate-900/95">
+                <div class="h-1.5 w-full ${theme.accentLine}"></div>
+
+                <div class="relative overflow-hidden ${theme.headerBg} px-4 py-3.5 sm:px-5">
+                  <div class="pointer-events-none absolute inset-0 ${theme.patternClass}"></div>
+                  <div class="relative flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl shadow-md ${theme.iconBg}">
+                        ${theme.iconSvg}
+                      </div>
+                      <div>
+                        <div class="flex flex-wrap items-center gap-1.5">
+                          <h3 class="text-base font-extrabold text-slate-900 dark:text-white">${escapeHtml(subject.name)}</h3>
+                          ${typeBadge}
+                          ${streakBadge}
+                        </div>
+                        <p class="text-xs font-semibold text-slate-600 dark:text-slate-400">${subject.attended} of ${subject.total} ${isLab ? 'hours' : 'classes'} attended</p>
+                      </div>
+                    </div>
+                    <span class="rounded-full px-3 py-1 text-xs font-extrabold shadow-sm ${style.badge}">
+                      ${style.statusLabel}
+                    </span>
+                  </div>
+                  <div class="relative mt-2.5 flex flex-wrap items-center gap-1">
+                    ${dayBadges}
+                  </div>
+                </div>
+
+                <div class="px-4 pt-3.5 pb-4 sm:px-5">
+                  <div class="relative h-3 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+                    <div
+                      class="h-full rounded-full transition-all duration-500 ease-out ${style.barClass}"
+                      style="width: ${barWidth}%"
+                    ></div>
+                    <div
+                      class="pointer-events-none absolute top-0 bottom-0 w-0.5 bg-slate-800/70 dark:bg-white/80"
+                      style="left: ${targetPercent}%"
+                      title="Target: ${targetPercent}%"
+                    ></div>
+                  </div>
+
+                  <p class="mt-2 text-xs font-semibold ${style.tip}">${guidance}</p>
+
+                  <div class="mt-3.5 flex flex-wrap items-center gap-1.5">
+                    <button
+                      type="button"
+                      data-id="${subject.id}"
+                      data-action="attended"
+                      class="subject-btn rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-600 px-3 py-2 text-xs font-bold text-white shadow-sm shadow-emerald-500/25 transition hover:from-emerald-600 hover:to-emerald-700 active:scale-95"
+                    >
+                      + Attended
+                    </button>
+                    <button
+                      type="button"
+                      data-id="${subject.id}"
+                      data-action="attended2"
+                      title="Log a 2-hour lab or double lecture"
+                      class="subject-btn rounded-xl border border-teal-200 bg-teal-50 px-2.5 py-2 text-xs font-extrabold text-teal-700 transition hover:bg-teal-100 active:scale-95 dark:border-teal-800 dark:bg-teal-950/60 dark:text-teal-300 dark:hover:bg-teal-900/60"
+                    >
+                      +2
+                    </button>
+                    <button
+                      type="button"
+                      data-id="${subject.id}"
+                      data-action="missed"
+                      class="subject-btn rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-bold text-rose-700 transition hover:bg-rose-100 active:scale-95 dark:border-rose-900 dark:bg-rose-950/60 dark:text-rose-300 dark:hover:bg-rose-900/60"
+                    >
+                      + Missed
+                    </button>
+                    <div class="ml-auto flex items-center gap-1">
+                      <button
+                        type="button"
+                        data-id="${subject.id}"
+                        data-action="edit"
+                        class="subject-btn rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+                      >
+                        ${isEditing ? 'Close' : 'Edit'}
+                      </button>
+                      <button
+                        type="button"
+                        data-id="${subject.id}"
+                        data-action="undo"
+                        ${canUndo ? '' : 'disabled'}
+                        class="subject-btn rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+                      >
+                        Undo
+                      </button>
+                      <button
+                        type="button"
+                        data-id="${subject.id}"
+                        data-action="delete"
+                        class="subject-btn rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-500 transition hover:border-rose-200 hover:bg-rose-50 hover:text-rose-700 dark:border-slate-700 dark:text-slate-400 dark:hover:border-rose-900 dark:hover:bg-rose-950/60 dark:hover:text-rose-300"
+                      >
+                        Delete
+                      </button>
+                    </div>
+                  </div>
+
+                  ${editPanel}
+                </div>
+              </li>
+            `;
+          })
+          .join('');
+      }
+
+      lastAnimatedCard = { id: null, type: null };
+      renderCalendar();
+      renderSimulator();
+      renderChart();
+      renderActivityLog();
+    }
+
+    // 5. EVENT LISTENERS
+    soundBtn.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      saveState();
+      applyPreferences();
+      if (soundEnabled) playSound('attend');
+      showToast(soundEnabled ? 'Sound effects enabled.' : 'Sound effects muted.');
+    });
+
+    darkModeBtn.addEventListener('click', () => {
+      isDarkMode = !isDarkMode;
+      saveState();
+      render();
+    });
+
+    targetSlider.addEventListener('input', () => {
+      targetPercent = Number(targetSlider.value);
+      saveState();
+      render();
+    });
+
+    typeFilterSelect.addEventListener('change', () => {
+      typeFilter = typeFilterSelect.value;
+      render();
+    });
+
+    sortSelect.addEventListener('change', () => {
+      sortMode = sortSelect.value;
+      render();
+    });
+
+    tabSubjectsBtn.addEventListener('click', () => {
+      activeTab = 'subjects';
+      render();
+    });
+
+    tabInsightsBtn.addEventListener('click', () => {
+      activeTab = 'insights';
+      render();
+    });
+
+    calPrevBtn.addEventListener('click', () => {
+      calMonth -= 1;
+      if (calMonth < 0) {
+        calMonth = 11;
+        calYear -= 1;
+      }
+      renderCalendar();
+    });
+
+    calNextBtn.addEventListener('click', () => {
+      calMonth += 1;
+      if (calMonth > 11) {
+        calMonth = 0;
+        calYear += 1;
+      }
+      renderCalendar();
+    });
+
+    calendarGridEl.addEventListener('click', (event) => {
+      const btn = event.target.closest('.cal-day-btn');
+      if (!btn) return;
+      selectedDateKey = btn.dataset.calDate;
+      renderCalendar();
+    });
+
+    function handleCalendarQuickLog(action, event) {
+      const subj = subjects.find((s) => s.id === Number(calLogSubject.value));
+      if (!subj) return;
+      recordAttendance(subj, action, selectedDateKey, event);
+      saveState();
+      render();
+      showToast(`Logged ${subj.name} for ${formatDateKeyLabel(selectedDateKey)}.`);
+    }
+
+    calLogAttend1Btn.addEventListener('click', (e) => handleCalendarQuickLog('attended', e));
+    calLogAttend2Btn.addEventListener('click', (e) => handleCalendarQuickLog('attended2', e));
+    calLogMissBtn.addEventListener('click', (e) => handleCalendarQuickLog('missed', e));
+
+    simSubjectSelect.addEventListener('change', renderSimulator);
+    simAttendSlider.addEventListener('input', renderSimulator);
+    simMissSlider.addEventListener('input', renderSimulator);
+
+    newSubjectDaysEl.addEventListener('click', (event) => {
+      const btn = event.target.closest('.new-day-btn');
+      if (!btn) return;
+      const day = btn.dataset.newDay;
+      if (newSubjectDays.includes(day)) {
+        newSubjectDays = newSubjectDays.filter((d) => d !== day);
+      } else {
+        newSubjectDays = WEEKDAYS.filter((d) => d === day || newSubjectDays.includes(d));
+      }
+      renderNewSubjectDays();
+    });
+
+    dayFilterBarEl.addEventListener('click', (event) => {
+      const btn = event.target.closest('.day-filter-btn');
+      if (!btn) return;
+      selectedDayFilter = btn.dataset.filterDay;
+      render();
+    });
+
+    addSubjectForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const name = subjectInput.value.trim();
+
+      if (!name) {
+        showFormError('Please enter a subject name.');
+        return;
+      }
+
+      const duplicate = subjects.some((s) => s.name.toLowerCase() === name.toLowerCase());
+      if (duplicate) {
+        showFormError(`"${name}" is already in your list.`);
+        return;
+      }
+
+      const chosenTheme = themeSelect.value === 'auto'
+        ? detectThemeKey(name, subjects.length)
+        : themeSelect.value;
+
+      subjects.push({
+        id: Date.now(),
+        name,
+        type: subjectTypeSelect.value === 'lab' ? 'lab' : 'lecture',
+        theme: chosenTheme,
+        days: [...newSubjectDays],
+        attended: 0,
+        total: 0,
+        history: []
+      });
+
+      subjectInput.value = '';
+      subjectTypeSelect.value = 'lecture';
+      themeSelect.value = 'auto';
+      showFormError('');
+      playSound('attend');
+      saveState();
+      render();
+      showToast(`Added ${name}.`);
+    });
+
+    subjectInput.addEventListener('input', () => {
+      if (!formErrorEl.classList.contains('hidden')) {
+        showFormError('');
+      }
+    });
+
+    subjectListEl.addEventListener('click', (event) => {
+      const btn = event.target.closest('.subject-btn');
+      if (!btn || btn.disabled) return;
+
+      const id = Number(btn.dataset.id);
+      const action = btn.dataset.action;
+
+      if (action === 'delete') {
+        if (editingId === id) {
+          editingId = null;
+          editError = '';
+        }
+        subjects = subjects.filter((s) => s.id !== id);
+        saveState();
+        render();
+        return;
+      }
+
+      if (action === 'edit') {
+        editingId = editingId === id ? null : id;
+        editError = '';
+        render();
+        return;
+      }
+
+      if (action === 'cancel-edit') {
+        editingId = null;
+        editError = '';
+        render();
+        return;
+      }
+
+      const subject = subjects.find((s) => s.id === id);
+      if (!subject) return;
+
+      if (action === 'attended' || action === 'attended2' || action === 'missed') {
+        recordAttendance(subject, action, TODAY_KEY, event);
+      } else if (action === 'undo' && subject.history.length > 0) {
+        const last = subject.history.pop();
+        const step = last === 'attended2' ? 2 : 1;
+        subject.total = Math.max(0, subject.total - step);
+        if (last === 'attended' || last === 'attended2') {
+          subject.attended = Math.max(0, subject.attended - step);
+        }
+        const statusToMatch = last === 'missed' ? 'missed' : 'attended';
+        const logIdx = activityLog.findIndex(
+          (entry) => entry.subjectId === subject.id && entry.status === statusToMatch && (entry.count || 1) === step
+        );
+        if (logIdx !== -1) {
+          activityLog.splice(logIdx, 1);
+        }
+      }
+
+      saveState();
+      render();
+    });
+
+    subjectListEl.addEventListener('submit', (event) => {
+      const form = event.target.closest('.edit-counts-form');
+      if (!form) return;
+      event.preventDefault();
+
+      const id = Number(form.dataset.id);
+      const subject = subjects.find((s) => s.id === id);
+      if (!subject) return;
+
+      const attendedVal = Number(form.elements.attended.value);
+      const totalVal = Number(form.elements.total.value);
+      const chosenType = form.elements.type ? form.elements.type.value : subject.type;
+      const chosenTheme = form.elements.theme ? form.elements.theme.value : subject.theme;
+      const checkedDays = Array.from(form.querySelectorAll('input[name="days"]:checked')).map((cb) => cb.value);
+
+      if (!Number.isInteger(attendedVal) || !Number.isInteger(totalVal) || attendedVal < 0 || totalVal < 0) {
+        editError = 'Please enter whole numbers 0 or greater.';
+        render();
+        return;
+      }
+
+      if (attendedVal > totalVal) {
+        editError = 'Attended classes cannot be greater than total classes.';
+        render();
+        return;
+      }
+
+      subject.attended = attendedVal;
+      subject.total = totalVal;
+      subject.type = chosenType === 'lab' ? 'lab' : 'lecture';
+      if (SUBJECT_THEMES[chosenTheme]) {
+        subject.theme = chosenTheme;
+      }
+      subject.days = checkedDays;
+      subject.history = [];
+      editingId = null;
+      editError = '';
+      saveState();
+      render();
+      showToast(`Updated ${subject.name}.`);
+    });
+
+    clearLogBtn.addEventListener('click', () => {
+      activityLog = [];
+      saveState();
+      render();
+      showToast('Activity log cleared.');
+    });
+
+    exportCsvBtn.addEventListener('click', () => {
+      const escapeCsv = (val) => `"${String(val).replace(/"/g, '""')}"`;
+      const rows = [
+        ['Subject', 'Type', 'Days', 'Attended', 'Total', 'Attendance %', 'Target %', 'Guidance']
+      ];
+
+      subjects.forEach((s) => {
+        const pct = calcPercentage(s.attended, s.total);
+        rows.push([
+          s.name,
+          s.type === 'lab' ? 'Lab (2h)' : 'Lecture',
+          (s.days || []).join(' / '),
+          s.attended,
+          s.total,
+          pct === null ? 'N/A' : `${pct}%`,
+          `${targetPercent}%`,
+          getTargetGuidance(s.attended, s.total, targetPercent)
+        ]);
+      });
+
+      const csvContent = rows.map((row) => row.map(escapeCsv).join(',')).join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'attendance-summary.csv';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+
+      showToast('Exported attendance-summary.csv');
+    });
+
+    backupJsonBtn.addEventListener('click', () => {
+      const payload = {
+        version: 3,
+        exportedAt: new Date().toISOString(),
+        targetPercent,
+        subjects,
+        activityLog
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'attendance-backup.json';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('Saved attendance-backup.json');
+    });
+
+    restoreJsonInput.addEventListener('change', (event) => {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || '{}'));
+          if (!Array.isArray(parsed.subjects)) {
+            showToast('That file is not a valid attendance backup.');
+            return;
+          }
+          subjects = parsed.subjects.map((s, idx) => ({
+            id: Number(s.id) || Date.now() + idx,
+            name: String(s.name || 'Subject'),
+            type: s.type === 'lab' ? 'lab' : 'lecture',
+            theme: SUBJECT_THEMES[s.theme] ? s.theme : detectThemeKey(s.name || '', idx),
+            days: Array.isArray(s.days) ? s.days.filter((d) => WEEKDAYS.includes(d)) : [],
+            attended: Math.max(0, Number(s.attended) || 0),
+            total: Math.max(0, Number(s.total) || 0),
+            history: Array.isArray(s.history) ? s.history : []
+          }));
+          if (Number.isFinite(Number(parsed.targetPercent))) {
+            targetPercent = Math.min(100, Math.max(50, Math.round(Number(parsed.targetPercent))));
+            targetSlider.value = String(targetPercent);
+          }
+          if (Array.isArray(parsed.activityLog)) {
+            activityLog = parsed.activityLog.map((e) => ({
+              ...e,
+              count: Number(e.count) || 1,
+              dateKey: e.dateKey || (e.timestamp ? toDateKey(new Date(e.timestamp)) : TODAY_KEY)
+            }));
+          }
+          editingId = null;
+          editError = '';
+          saveState();
+          render();
+          showToast('Backup restored successfully!');
+        } catch (err) {
+          showToast('Could not read that backup file.');
+        } finally {
+          restoreJsonInput.value = '';
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    resetAllBtn.addEventListener('click', () => {
+      subjects.forEach((s) => {
+        s.attended = 0;
+        s.total = 0;
+        s.history = [];
+      });
+      activityLog = [];
+      editingId = null;
+      editError = '';
+      saveState();
+      render();
+      showToast('All subject counts and logs have been reset.');
+    });
+
+    // Initial render
+    render();
+  </script>
+</body>
+</html>
